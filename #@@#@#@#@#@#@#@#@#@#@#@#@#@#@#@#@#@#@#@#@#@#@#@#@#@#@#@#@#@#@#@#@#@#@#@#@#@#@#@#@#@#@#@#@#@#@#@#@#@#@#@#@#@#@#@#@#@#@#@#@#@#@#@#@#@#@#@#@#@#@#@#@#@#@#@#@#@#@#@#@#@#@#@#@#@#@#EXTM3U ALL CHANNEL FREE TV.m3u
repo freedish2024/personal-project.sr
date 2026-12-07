@@ -5849,6 +5849,18 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212891/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212892/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTffycaRMUGdDo4OkEglzGRzW-KdWMJH0vu8Ujmn2yDA&s=10",Steven Spielberg Presents Animaniacs
 https://183.giatvcdn.com/giatvplayout7/giatv-212910/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqAO2x-kYADwlg34cd7jdnQRQULvpXfyznGdo9jQS1pQ&s=10",titans go
+https://183.giatvcdn.com/giatvplayout7/giatv-212983/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZuejV7pkiXy_Jyc0u03Mpa7clDFS-h6B4MOFHxM9vjg&s=10",Pokemon
+https://183.giatvcdn.com/giatvplayout7/giatv-212971/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIJ_k2bgu2Tla8DFZ9IEIsdWFoUZ8FST_Lxp2MpRD0oQ&s=10",pantera
+https://183.giatvcdn.com/giatvplayout7/giatv-212968/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqAO2x-kYADwlg34cd7jdnQRQULvpXfyznGdo9jQS1pQ&s=10",titans go
+https://183.giatvcdn.com/giatvplayout7/giatv-212964/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ99gW--u2BlxYBq48BUZUTBObvJfrPa1fKDtP45NeNtw&s=10",colorado
+https://183.giatvcdn.com/giatvplayout7/giatv-212963/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdHmNE7u9ncG8hHgzklwTni0gFyPTcrZcTDB3uoxwKA&s=10",Pato
+https://183.giatvcdn.com/giatvplayout7/giatv-212970/playlist.m3u8
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_wpr6B_G_BvhVbYvL4EfoAUc4MpxMPDqb8JWBGb5mgw&s=10",TOONCAST
 http://170.83.16.50:80/TOONCAST/index.m3u8
@@ -6093,7 +6105,14 @@ https://new.rkdy-playlist.workers.dev/p1/live/477852.m3u8?token=RKDYIPTV&key=rkd
 https://new.rkdy-playlist.workers.dev/p1/live/477855.m3u8?token=RKDYIPTV&key=rkdyiptv{ctnh963ms88y00hq}
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/76604.jpeg",Bengali suspen movie
 https://new.rkdy-playlist.workers.dev/p1/live/477856.m3u8?token=RKDYIPTV&key=rkdyiptv{ctnh963ms88y00hq}
-
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/4761.jpeg",Bengali movie 2015-14
+https://new.rkdy-playlist.workers.dev/p1/live/4761.m3u8?token=RKDYIPTV&key=rkdyiptv{thivv6olqj112uhy}
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/4761.jpeg",Bengali movie 2016-17
+https://new.rkdy-playlist.workers.dev/p1/live/4762.m3u8?token=RKDYIPTV&key=rkdyiptv{thivv6olqj112uhy}
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/76604.jpeg",Bengali movie 2020-21
+https://new.rkdy-playlist.workers.dev/p1/live/4763.m3u8?token=RKDYIPTV&key=rkdyiptv{thivv6olqj112uhy}
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/76604.jpeg",Bengali movie 2022-23
+https://new.rkdy-playlist.workers.dev/p1/live/4764.m3u8?token=RKDYIPTV&key=rkdyiptv{thivv6olqj112uhy}
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/77795.jpg",Posanjit Chatterjee
 https://new.rkdy-playlist.workers.dev/p1/live/481439.m3u8?token=RKDYIPTV&key=rkdyiptv{tn83irwg96tba5hw}
@@ -8582,6 +8601,8 @@ https://bdix.ottking.top:8082/MADANI-TV/video.m3u8?token=ottking_247_7
 https://bdix.ottking.top:8082/Iqra-Bangla/video.m3u8?token=ottking_247_7
 #EXTINF:-1, Star News
 https://bdix.ottking.top:8082/Star-News/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WwOEQBojotoLpvMF2JhV1MWm9SwWDAj-9DM3mwfkhw&s", Ltv
+https://edge.ottking.com.bd:8182/-LTV-/index.m3u8
 #EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WwOEQBojotoLpvMF2JhV1MWm9SwWDAj-9DM3mwfkhw&s",LTv
 https://bdix.ottking.top:8082/OTT-KING-TV-music/video.m3u8?token=ottking_247_7
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kO8uM2Iwy-Ydtu6i3Gsku6Q2dskadTbtOUIEZ7BvGdNWQ=s900-c-k-c0x00ffffff-no-rj",GAAN BANGLA
