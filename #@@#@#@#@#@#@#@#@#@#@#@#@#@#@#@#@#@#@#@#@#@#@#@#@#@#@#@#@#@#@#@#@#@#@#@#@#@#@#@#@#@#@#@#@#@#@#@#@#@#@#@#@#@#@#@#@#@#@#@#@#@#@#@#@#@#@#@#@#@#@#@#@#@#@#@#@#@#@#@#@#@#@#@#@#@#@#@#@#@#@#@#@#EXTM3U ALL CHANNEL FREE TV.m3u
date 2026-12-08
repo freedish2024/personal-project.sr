@@ -16,7 +16,8 @@ https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/
 http://tv.cloudcdn.me/live.ts?channelId=57497&uid=7133&deviceMac=00:1A:79:4A:02:91
 #EXTINF:-1 tvg-id="" tvg-name="IS: Al Quran Al Kareem" tvg-link="" tvg-logo="https://yt3.ggpht.com/ytc/AMLnZu_Gxy8ywjMY6_YPX-1uYtUGA56FOfDoBsH62-ekNA=s900-c-k-c0x00ffffff-no-r" group-title="ISLAMIC CHANNELS" ,IS: Al Quran Al Kareem
 http://tv.cloudcdn.me/live.ts?channelId=132248&uid=7133&deviceMac=00:1A:79:4A:02:91
-
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2998.jpeg",Saudi Quran
+https://new.rkdy-playlist.workers.dev/p1/live/2998.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
 
 #EXTINF:-0 tvg-logo="https://yt3.ggpht.com/ytc/AMLnZu_Gxy8ywjMY6_YPX-1uYtUGA56FOfDoBsH62-ekNA=s900-c-k-c0x00ffffff-no-rj",Al Quran Al Kareem
 https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8
@@ -82,6 +83,8 @@ https://app.ncare.live/streams/makkahtv.stream/playlist.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=132247&uid=7133&deviceMac=00:1A:79:4A:02:91
 #EXTINF:-1 tvg-id="" tvg-name="IS: Makkah tv" tvg-link="" tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/disp/5339cb11375111.560f6b587c7c3.jpg" group-title="ISLAMIC CHANNELS" ,IS: Makkah tv
 http://tv.cloudcdn.me/live.ts?channelId=4203&uid=7133&deviceMac=00:1A:79:4A:02:91
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2993.jpeg",Makka Tv
+https://new.rkdy-playlist.workers.dev/p1/live/2993.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
 
 #EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://i.imgur.com/3bug9dU.png",Iqraa TV  
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
@@ -96,22 +99,41 @@ https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv5/playlist.m
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://fomnybox.com/tvlogo/zad-tv-live.jpg",Zad Tv
 https://183.giatvcdn.com/ssh101/ssh101/7877/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/3014.jpeg",Zad TV
+https://new.rkdy-playlist.workers.dev/p1/live/3014.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
 #EXTINF:-1 tvg-logo="https://www.zad.tv/wp-content/uploads/2015/04/logo.png" group-title="Saudi Arabia(السعودية)", ZAD
 https://filoox.vercel.app/live/353569.m3u8
 #EXTINF:-1 tvg-logo="https://www.zad.tv/wp-content/uploads/2015/04/logo.png" group-title="Saudi Arabia(السعودية)", ZAD
 http://vip.ates81.com:2095/live/221122mvLt/zHbLQq584fW3/168051.m3u
 #EXTINF:-1 tvg-logo="https://www.zad.tv/wp-content/uploads/2015/04/logo.png" group-title="Saudi Arabia(السعودية)", ZAd
-http://opplex.ch:8080/Adnan8439/Adnan0000/353569
+http://opplex.ch:8080/Hamza45/Substore123@/353569
 #EXTINF:-1 tvg-logo="https://www.zad.tv/wp-content/uploads/2015/04/logo.png" group-title="Saudi Arabia(السعودية)", ZAD
 http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/88209
 #EXTINF:-1 tvg-logo="https://www.zad.tv/wp-content/uploads/2015/04/logo.png" group-title="Saudi Arabia(السعودية)", ZAD
 http://fast.luckonline.eu/live/y49sz6KMQs/6115263489/5117.ts
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2995.jpeg",AR Resala
+https://new.rkdy-playlist.workers.dev/p1/live/2995.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
 #EXTINF:-1 group-title="Arab" tvg-logo="https://qanawat.taghtia.com/assets/channels/al-resalah.png",Al Resalah HD
-http://opplex.ch:8080/Adnan8439/Adnan0000/353510
+http://opplex.ch:8080/Hamza45/Substore123@/353510
 #EXTINF:-1 group-title="Arab" tvg-logo="https://qanawat.taghtia.com/assets/channels/al-resalah.png",Al Resalah HD
 http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/1030
 #EXTINF:-1 group-title="Arab" tvg-logo="https://qanawat.taghtia.com/assets/channels/al-resalah.png",Al Resalah HD
 https://filoox.vercel.app/live/353510.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2946.jpeg",AR Resala
+https://new.rkdy-playlist.workers.dev/p1/live/2946.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2949.jpeg",Alerth Alnbawi
+https://new.rkdy-playlist.workers.dev/p1/live/2949.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2955.jpeg",Alsahraa
+https://new.rkdy-playlist.workers.dev/p1/live/2955.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2956.jpeg",Alwaqie TV
+https://new.rkdy-playlist.workers.dev/p1/live/2956.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2961.jpeg",Bedaya TV
+https://new.rkdy-playlist.workers.dev/p1/live/2961.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2989.jpeg",Kaifa TV
+https://new.rkdy-playlist.workers.dev/p1/live/2989.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2997.png",Saout Alaqila
+https://new.rkdy-playlist.workers.dev/p1/live/2997.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://play-lh.googleusercontent.com/3BvcA_dNn5tjSlM_VWVu9ghtMsOznAcQFX5ddrrAsc8T4NeSfwb50iS2g8A9exdKbw",Vision TV
 http://82.212.74.98:8000/live/hls/7823.m3u8
@@ -5676,6 +5698,27 @@ https://new.rkdy-playlist.workers.dev/p1/live/473727.m3u8?token=RKDYIPTV&key=rkd
 https://183.giatvcdn.com/giatvplayout7/giatv-212697/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/70350.jpeg", Power Rangers
 https://new.rkdy-playlist.workers.dev/p1/live/473691.m3u8?token=RKDYIPTV&key=rkdyiptv{yrsxm5pbamozmqky}
+#EXTINF:-1 tvg-id="ts905" tvg-logo="https://mediaready.videoready.tv/tatasky-epg/image/fetch/f_auto,fl_lossy,q_auto,h_250,w_250/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-62236-kny7yzaw-v1/imageContent-62236-kny7yzaw-m1.png" group-title="Hindi;Kids",ETV Bal Bharat
+https://new.rkdy-playlist.workers.dev/p1/live/482334.m3u8?token=RKDYIPTV&key=rkdyiptv%7By6uz6ewed44u1us0%7D
+#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm7ZxGBaQF0GiQwTSGqaax2Q5v2MWnfLuyKeMLMR0hYpTiQL7F_YWN8xA&s=10",Sinchen
+https://new.rkdy-playlist.workers.dev/p3/live/4426.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
+#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxTzYJerGSc9D06JEt-xGbB8-f5Kwp1ITCq3il0JQjPRf3leqJ6rsEezsy&s=10",Perman
+https://new.rkdy-playlist.workers.dev/p3/live/4441.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
+#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd9MjRlL2jrjnhfHApO0ixbL1omr7QOLcC9Zjpcengqx-Ht_ExVrVqY_S-&s=10",Doraemon
+https://new.rkdy-playlist.workers.dev/p3/live/4437.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
+#EXTINF:-1 group-title="CARTOON" tvg-logo="https://i.postimg.cc/FzHFbZ92/images-6-1.jpg",kung fu panda
+https://new.rkdy-playlist.workers.dev/p3/live/4433.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bz83ys2jigjvk98i8%7D
+#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKVRx2KOXImi3auWLotXKDNfTHmI74xSEnErICy1DisSyYqTsfFQXgviBh&s=10",Mr Been
+https://new.rkdy-playlist.workers.dev/p3/live/4444.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bz83ys2jigjvk98i8%7D
+#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT86cdj_zcE45Wa8B8JcHma6T7IPCC1dQE0ew&s",BEN 10 ULTIMATE ALIEN
+https://new.rkdy-playlist.workers.dev/p3/live/4438.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
+#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzdnsGbhgegFUg44_b1dXR86k0_hU68okWXg&s",BEN 10 OMNIVERSE
+https://new.rkdy-playlist.workers.dev/p3/live/4439.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
+#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5e7eMs9ij-8hE3pUJii8iVQFoRO6XdkjZxA&s",BEN TEN CLASSIC
+https://new.rkdy-playlist.workers.dev/p3/live/4442.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
+#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLYdkmKmndjX8M3Iz-spuapBA2aifgu_6cQBSBtNrKvewbr7encDJVMQn3&s=10",BEN 10 ALIEN FORCE HD
+https://new.rkdy-playlist.workers.dev/p3/live/4440.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
+
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/4008.jpeg", Looney Tunes
 https://new.rkdy-playlist.workers.dev/p1/live/4008.m3u8?token=RKDYIPTV&key=rkdyiptv{yrsxm5pbamozmqky}
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/77045.jpg",Shune the Sheep 
@@ -5700,6 +5743,10 @@ https://new.rkdy-playlist.workers.dev/p1/live/481406.m3u8?token=RKDYIPTV&key=rkd
 https://new.rkdy-playlist.workers.dev/p1/live/4005.m3u8?token=RKDYIPTV&key=rkdyiptv{xukae4htz9mzqjwv}
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/4001.png",Pink Panther
 https://new.rkdy-playlist.workers.dev/p1/live/4001.m3u8?token=RKDYIPTV&key=rkdyiptv{xukae4htz9mzqjwv}
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2277.png",Minika Go
+https://new.rkdy-playlist.workers.dev/p1/live/2277.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2276.png",Minika Cocuk
+https://new.rkdy-playlist.workers.dev/p1/live/2276.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/2781.jpeg",Karameesh
 https://new.rkdy-playlist.workers.dev/p1/live/2781.m3u8?token=RKDYIPTV&key=rkdyiptv{xukae4htz9mzqjwv}
@@ -6081,6 +6128,8 @@ https://playout.vidiyo.com/api/v1/streams/2f2564d81116d8fdce4bf6c925574af6338735
 https://183.giatvcdn.com/giatvplayout7/giatv-210444/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ6d7sdOr_I2vWoQqX1ozxa4ekLrOsHkyBYh780dGNqg&s=10",Times Music Assam
 https://183.giatvcdn.com/giatvplayout7/giatv-212411/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6166.png",Family Movie Channel
+https://new.rkdy-playlist.workers.dev/p1/live/6166.m3u8?token=RKDYIPTV&key=rkdyiptv%7B2rz1se52t4zwycef%7D
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/77793.jpeg",Bangla Comedy natok
 https://new.rkdy-playlist.workers.dev/p1/live/481437.m3u8?token=RKDYIPTV&key=rkdyiptv{ezkgggud4smnjv19}
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/77793.jpeg",Bangla Drama natok
