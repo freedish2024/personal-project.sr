@@ -5150,8 +5150,12 @@ http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/63419
 
 #EXTINF:-0 tvg-logo="https://yt3.ggpht.com/ytc/AMLnZu_Gxy8ywjMY6_YPX-1uYtUGA56FOfDoBsH62-ekNA=s900-c-k-c0x00ffffff-no-rj",Al Quran Al Kareem
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/tracks-v1a1/mono.m3u8
+#EXTINF:-0 tvg-logo="https://yt3.ggpht.com/ytc/AMLnZu_Gxy8ywjMY6_YPX-1uYtUGA56FOfDoBsH62-ekNA=s900-c-k-c0x00ffffff-no-rj",Al Quran Al Kareem
+https://drk6xq0vhn.gpcdn.net/hls/saudi_quran_720/index.m3u8
 #EXTINF:-0 tvg-logo="https://shababel3alam.com/wp-content/uploads/2022/10/%D8%AA%D8%B1%D8%AF%D8%AF-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF.jpg",Al Sunnah Al Nabawiyah
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/tracks-v1a1/mono.m3u8
+#EXTINF:-0 tvg-logo="https://shababel3alam.com/wp-content/uploads/2022/10/%D8%AA%D8%B1%D8%AF%D8%AF-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF.jpg",Al Sunnah Al Nabawiyah
+https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah_720/index.m3u8
 #EXTINF:-0 tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/disp/5339cb11375111.560f6b587c7c3.jpg",Makkah TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkahtv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-language="English" tvg-logo="https://i.imgur.com/3bug9dU.png" group-title="Religious",Iqraa Europe Africa
@@ -6532,6 +6536,15 @@ https://cdn.pishow.tv/ott/live/1231/1231_1.m3u8
 https://iptvcable.netlify.app/Altogether-007/Kolkata/ColorsBanglaHD.m3u8
 #EXTINF:-1,Somoy tv
 http://198.195.239.50:8095/somoyTv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/DURANTA%20TV1745043400.png",Duranta TV
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-DURONTO-TV-HD/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/BAL%20BHARAT1745041576.png",Etv Bal Bharat Bangla
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-ETV-BAL-BHARAT/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/SONIC1745041154.png",Sonic Bangla
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-SONIC/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/NICK1745041451.png",Nick Bangla
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-NICK-SD/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/3uOW-LJchrMU9b4UBAvyxUB_jGj8McvtxhET8pqOhCYWQWNubxeYPYzmYWi91lOaiwp3zHM=s900-c-k-c0x00ffffff-no-rj",Wow Kids
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -7920,13 +7933,13 @@ http://91.146.94.234:10001/play/a0fd
 
 
 #EXTINF:-1 tvg-id="206c4fa8e760" tvg-name="Cartoon Network HD" tvg-logo="https://images.toffeelive.com/images/program/26942/logo/240x240/mobile_logo_443429001678950505.png" group-title="Toffee", Cartoon Network HD
-https://ottbanglaplatform.com/tv/toffee/live.php?id=cartoon_network_hd&e=.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/cn_hd_720/index.m3u8
 #EXTINF:-1 tvg-id="8be5ec5d5d7c" tvg-name="Cartoon Network" tvg-logo="https://images.toffeelive.com/images/program/27232/logo/240x240/mobile_logo_320294001679201065.png" group-title="Toffee", Cartoon Network
-https://ottbanglaplatform.com/tv/toffee/live.php?id=cartoon_network_sd&e=.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/cn_sd_720/index.m3u8
 #EXTINF:-1 tvg-id="38060f0d4077" tvg-name="Pogo" tvg-logo="https://images.toffeelive.com/images/program/27159/logo/240x240/mobile_logo_740957001679201029.png" group-title="Toffee", Pogo
 http://maxotts.maxdigitaltv.com/x-media/C200/master.m3u8
 #EXTINF:-1 tvg-id="38060f0d4077" tvg-name="Pogo" tvg-logo="https://images.toffeelive.com/images/program/27159/logo/240x240/mobile_logo_740957001679201029.png" group-title="Toffee", Pogo
-https://ottbanglaplatform.com/tv/toffee/live.php?id=pogo_sd&e=.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/pogo_sd_720/index.m3u8
 #EXTINF:-1 tvg-id="1fe9cf550c24" tvg-name="Discovery Kids" tvg-logo="https://images.toffeelive.com/images/program/611/logo/240x240/mobile_logo_430542001673177743.png" group-title="Toffee", Discovery Kids
 https://ottbanglaplatform.com/tv/toffee/live.php?id=discovery_kids&e=.m3u8
 #EXTINF:-1 tvg-id="57bd9c2493c1" tvg-name="SONY YAY VIP" tvg-logo="https://images.toffeelive.com/images/program/612/logo/240x240/mobile_logo_091186001666784752.png" group-title="Toffee", SONY YAY VIP
@@ -7935,6 +7948,10 @@ https://ottbanglaplatform.com/tv/toffee/live.php?id=sonyyay&e=.m3u8
 https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
 #EXTINF:-1 tvg-id="1fe9cf550c24" tvg-name="Discovery Kids" tvg-logo="https://images.toffeelive.com/images/program/611/logo/240x240/mobile_logo_430542001673177743.png" group-title="Toffee", Discovery Kids
 https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
+#EXTINF:-1 tvg-id="1fe9cf550c24" tvg-name="Discovery Kids" tvg-logo="https://images.toffeelive.com/images/program/611/logo/240x240/mobile_logo_430542001673177743.png" group-title="Toffee", Discovery Kids
+https://drk6xq0vhn.gpcdn.net/hls/discovery_kids_720/index.m3u8
+#EXTINF:-1 tvg-id="57bd9c2493c1" tvg-name="SONY YAY VIP" tvg-logo="https://images.toffeelive.com/images/program/612/logo/240x240/mobile_logo_091186001666784752.png" group-title="Toffee", SONY YAY VIP
+https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z_720/index.m3u8
 #EXTINF:-1 tvg-id="57bd9c2493c1" tvg-name="SONY YAY VIP" tvg-logo="https://images.toffeelive.com/images/program/612/logo/240x240/mobile_logo_091186001666784752.png" group-title="Toffee", SONY YAY VIP
 https://stream.ottplus.live/live/sony_yay_abr/index.m3u8
 #EXTINF:-1 tvg-id="1345" tvg-name="Sonic Bangla" tvg-type="Kids" group-title="@bdixtv_official | Kids" tvg-language="Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sonic_Bangla.png",Sonic Bangla
@@ -8542,9 +8559,21 @@ http://103.168.8.174:9999/stream/channelid/796504466?profile=pass
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRizJBH0GIxezlsS5erm4tfZw01p6zo33jw7FVJXa4AXw&s=10",Star Bangla
 http://103.168.8.174:9999/stream/channelid/349686087?profile=pass
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.lyngsat.com/logo/tv/ff/filmy-bangla-tv.png", Filmy Bangla
-http://103.168.8.174:9999/stream/channelid/263534320?profile=pass
+http://103.168.8.174:9999/stream/channelid/447294540?profile=pass
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.lyngsat.com/logo/tv/bb/b-bangla-tv.png",B Bangla Tv
 http://103.168.8.174:9999/stream/channelid/356761638?profile=pass
+#EXTINF:-1,Channel 1
+https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
+#EXTINF:-1,Star News
+https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
+#EXTINF:-1,islamic tv
+https://drk6xq0vhn.gpcdn.net/hls/islamic_tv_720/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://assets-prod.services.toffeelive.com/w_480,q_75,f_webp/DNMXs5UBm1RY_In7IJ72/posters/737b5c6e-8435-4cd8-81de-16a499fa6f4e.png", Toffee Drama
+https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/1080/1080.m3u8?hdntl=Expires=1796817447~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYjQzMzhiNzktMzY3OC00MTlkLWE1ZWQtMDNiYjZhMWY2NzU3In0~Signature=AUZ1KhenMkbNYRj8tTGtPPkdohzW3Fw4fp2KEhqZ01s_8q370XHfzq8aiSGfrgEQZWDJAoZW6D10AZvORaT_qHHIqM4G&nocache=1796731047858
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://assets-prod.services.toffeelive.com/w_480,q_75,f_webp/b60Ss5UBrjBfS2_RJPb8/posters/c68ede73-0be0-41b7-9130-9628a16f2feb.png", Toffee Movie
+https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1796734742~Starts=1796731142~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYjQzMzhiNzktMzY3OC00MTlkLWE1ZWQtMDNiYjZhMWY2NzU3In0~Signature=v_UIPKtFfy4o16ZgxQ9qwrOarGWIgsMJhvv2uaDEauqqFw8s-esQ3Ez2v1fLxOjRqVDriakS8WYjaW13NyBGCw&nocache=1796731143071
+#EXTINF:-1,XPLOR hd
+https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-XPLOR-HD/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1,zeezesthd
 http://107.167.16.138/zeezesthd/tracks-v1a1/mono.ts.m3u8?token=test
 
@@ -8702,6 +8731,8 @@ https://bdix.ottking.top:8082/CHANNEL-24/video.m3u8?token=ottking_247_7
 https://bdix.ottking.top:8082/ZEE-BANGLA-HD/index.m3u8?token=ottking_247_7
 #EXTINF:-1, Lotus
 https://bdix.ottking.top:8082/LOTUS-TV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Sun bangla
+https://bdix.ottking.top:8082/SUN-BANGLA-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1, Sun bangla
 https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Bangla_HD/hls_fta/Sun_Bangla_HD.m3u8
 #EXTINF:-1, Mnx
