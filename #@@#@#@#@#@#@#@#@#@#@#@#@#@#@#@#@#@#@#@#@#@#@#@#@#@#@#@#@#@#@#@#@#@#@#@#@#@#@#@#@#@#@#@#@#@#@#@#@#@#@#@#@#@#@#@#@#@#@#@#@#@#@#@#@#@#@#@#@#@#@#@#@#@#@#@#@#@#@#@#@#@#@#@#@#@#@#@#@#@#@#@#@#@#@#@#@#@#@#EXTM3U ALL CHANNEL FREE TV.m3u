@@ -5574,6 +5574,17 @@ http://202.80.222.20/cdn/iptv/Tvod/001/channel2000067/1024.m3u8
 http://202.80.222.20/cdn/iptv/Tvod/001/channel2000024/1024.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://api.visionplustv.id/static/twljkq.webp",Muslim Tv
 http://202.80.222.20/cdn/iptv/Tvod/001/channel2000021/1024.m3u8
+#EXTINF:-1 group-title="BANGLADESH" tvg-logo="http://nettv.live/uploads/allimg/26/1-26120H101240-L.png",palabroad
+https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
+#EXTINF:-1 group-title="BANGLADESH" tvg-logo="http://nettv.live/uploads/allimg/26/1-26120H113270-L.png",wattan
+https://htvmada.mada.ps:4443/wattan/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="BANGLADESH" tvg-logo="http://nettv.live/uploads/allimg/26/1-26120H02S50-L.png",holyquran
+http://streaming.zaytonatube.com:8080/holyquran/holyquran/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="BANGLADESH" tvg-logo="http://nettv.live/uploads/allimg/26/1-260Q62154450-L.png",bakixebertv
+https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
+#EXTINF:-1 group-title="BANGLADESH" tvg-logo="http://nettv.live/uploads/25/1-25120421141DD.png",tvmuslim
+https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vo6cEYi.png" group-title="Religious",Iman TV (720p)
 https://live.relentlessinnovations.net:1936/imantv/imantv/index.m3u8
 #EXTINF:-1 group-title="-", JB CABLES TV
@@ -5633,7 +5644,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212178/playlist.m3u8
 https://playout.vidiyo.com/api/v1/streams/ac8a2c0e72eadbff9acb5d1e4a730385933f748f20f83b78b541498a6407115d/master.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNys_tABy8wFovL2yW-wsDOVthPZzwxjQDTwUmMRBzMQ&s=10",Bantul The Gret
 https://183.giatvcdn.com/giatvplayout7/giatv-212451/playlist.m3u8
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSom9195XvJvT6YLxsMaGSaw0NxcmokI0wlzxO59z9V5A&s=10",Lullu Bhuter Goppo
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdE4rNQJp4Nkz5fWPg06JXfnuD74RjcyLGFCoMAmpNdec9Hbi_ALL051I7&s=10",Lullu Bhuter Goppo
 https://183.giatvcdn.com/giatvplayout7/giatv-212377/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvuEaTdLR_Y02dYs7HF0SoU6wmBELdIZ80TN-AlXKaDw&s",Thakumar Jhuli
 https://183.giatvcdn.com/giatvplayout7/giatv-212240/playlist.m3u8
@@ -5828,6 +5839,14 @@ https://playout.vidiyo.com/api/v1/streams/e28f71f6d63a5ba71bc6f5e4674727c6acc0bc
 https://183.giatvcdn.com/giatvplayout7/giatv-212534/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1g8s9Oj9bxKZncn8Cl7RNcFt4Y_hScOcLMP2f2mOwPw&s=10",Ver Phineas y Ferb
 https://183.giatvcdn.com/giatvplayout7/giatv-212841/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL9sLh3Smpd2_TgVIKYvr7Mb18rwRZBB-cGuEt5ghUMuQPf5TV1FfCUJc7&s=10", KID KAT
+https://183.giatvcdn.com/giatvplayout7/giatv-213096/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4f3dGB1jGNoeI18Qqdi2niSAckzqNYLxNwnQPPeGr7ptHhmnP4-5va0z8&s=10", JUMAJI
+https://183.giatvcdn.com/giatvplayout7/giatv-213094/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0U4co1YZVL8olycwpku96w808PyXfX0oeg8CaGwQTvQ&s=10", JAKE LONG
+https://183.giatvcdn.com/giatvplayout7/giatv-213092/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXRmEzQo6bz8ZyePRTXrQQTdFGMvcciuDzMjHO3w8Jew&s=10", INSPECTOR GADGET
+https://183.giatvcdn.com/giatvplayout7/giatv-213077/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://ssh101.com/img/monitvhd.jpg",Monitvhd
 https://183.giatvcdn.com/ssh101/ssh101/monitvhd/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://ssh101.com/img/simptestnews.jpg",Simptestnews
@@ -5912,7 +5931,30 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212964/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212963/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdHmNE7u9ncG8hHgzklwTni0gFyPTcrZcTDB3uoxwKA&s=10",Pato
 https://183.giatvcdn.com/giatvplayout7/giatv-212970/playlist.m3u8
-
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://gia.tv/streams/pptv/212270.jpg?1796780896", Inspiracion Tv
+https://183.giatvcdn.com/giatvplayout7/giatv-212270/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRca27ZHNNnOcu13V8sboWJQsfnVLkSrztc46JwJWgjQQ&s=10",ESCUSDRON TIEPO
+https://183.giatvcdn.com/giatvplayout7/giatv-213074/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://m.media-amazon.com/images/M/MV5BNjVjMTI4MmEtZTYwOC00ODdhLTg4ODctYjVlZDc0Yzc3YTU4XkEyXkFqcGc@._V1_.jpg", cats cratch
+https://183.giatvcdn.com/giatvplayout7/giatv-213047/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://c8.alamy.com/comp/AT87G1/buzz-buz-light-year-lightyear-america-american-cinema-film-character-AT87G1.jpg", Buz
+https://183.giatvcdn.com/giatvplayout7/giatv-213045/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fd/Droopy_dog.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", Dog
+https://183.giatvcdn.com/giatvplayout7/giatv-213061/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTMpsJgAT1FNfvSdO8GCLTka6MxGtkCQi3Rw&s",RICOCHET
+https://183.giatvcdn.com/giatvplayout7/giatv-213060/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCY8ln2XiSUozTFAwV9tZgRi27KQ-M1b7-MoKs_hqofw&s=10",DOS CONEJOS
+https://183.giatvcdn.com/giatvplayout7/giatv-213064/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQksqlAvMdu67dfKilKuQ1-CKAuM7wTxo5rLYxrBsP5Dg&s=10",Aladin
+https://183.giatvcdn.com/giatvplayout7/giatv-213068/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fd/Droopy_dog.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Dropy
+https://183.giatvcdn.com/giatvplayout7/giatv-213070/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQee7goNlXgLqkjHp6jPqeD3-6SWIxOltdGUfxLs4l7bL5wnspEAlG5l_5B&s=10",schnokums
+https://183.giatvcdn.com/giatvplayout7/giatv-213073/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEXhEfu330rVUZ4SJ3Hu33PFm4j_Kqt79RNxFZmELaWQ&s=10",BRANDY BIGOTES
+https://183.giatvcdn.com/giatvplayout7/giatv-213110/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTddRNiGuMTHED943-u2WNfzHcUjN9kATyRtHrslj6QNQ&s=10",VIENTO NORTE
+https://183.giatvcdn.com/giatvplayout7/giatv-213102/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_wpr6B_G_BvhVbYvL4EfoAUc4MpxMPDqb8JWBGb5mgw&s=10",TOONCAST
 http://170.83.16.50:80/TOONCAST/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBWtzlDqbOygr_5kcP1YwEy_0QePUC0HiIbVHx3BV_3Q&s=10",Ver Patoaventuras
@@ -6261,6 +6303,12 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212389/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212376/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2c9l3ZNKvUhoDLsvd-yQ_1zQEc4TtmKHLarRudZhEgA&s=10",Hindi Music Ultra
 https://183.giatvcdn.com/giatvplayout7/giatv-212373/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",TPlay Music 212311
+https://183.giatvcdn.com/giatvplayout7/giatv-212311/playlist.m3u8
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",TPlay Music 212353
+https://183.giatvcdn.com/giatvplayout7/giatv-212353/playlist.m3u8
+
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",TPlay Music 212371
 https://183.giatvcdn.com/giatvplayout7/giatv-212371/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",TPlay Music 212372
@@ -6269,8 +6317,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212372/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212365/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",T Serial
 https://183.giatvcdn.com/giatvplayout7/giatv-212355/playlist.m3u8
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",TPlay Music 212345
-https://183.giatvcdn.com/giatvplayout7/giatv-212345/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",TPlay Music 212349
+https://183.giatvcdn.com/giatvplayout7/giatv-212349/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",TPlay Music 212305
 https://183.giatvcdn.com/giatvplayout7/giatv-212305/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",TPlay Music 212299
@@ -6546,6 +6594,8 @@ https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-SONIC/tracks-v1a1/mono.
 #EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/NICK1745041451.png",Nick Bangla
 https://cdn1.moviemasti.net/iptv/9thUITTaawbTrJNH8W6R/dc-NICK-SD/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1,kidcohd
+http://avrstream.com:1935/live/kidcohd/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/3uOW-LJchrMU9b4UBAvyxUB_jGj8McvtxhET8pqOhCYWQWNubxeYPYzmYWi91lOaiwp3zHM=s900-c-k-c0x00ffffff-no-rj",Wow Kids
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1,DA VANCI KIDS
