@@ -799,7 +799,108 @@ https://136044159.r.cdnsun.net/storychannel.m3u8
 https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 #EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD",Star World Middle East (720p)
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
-
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDfO87af6oeuWnWL5JGh8ebqvmlPPF2qLnnp0wLGcE&s=10",beIN Gourmet
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW4PFLasXf8w0qUR2H1GwoyMgrOBRq0QbLtO4WaxgbiA&s=10",beIN Drama 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj0kyI8MWrwNuxYPfNZLmmZg20JRZ1LxpUQp4Nx69BNw&s=10",beIN Movies 4 Family
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnBZqpisVPY-TZWgo9A7yCSTIKTEc5cvCSeEyoPj6TEQ&s=10",beIN Movies 3 Drama
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkVtzhnpOr-fS_E5GY6Xz7Vr2EZzbehKIOwn7j2e6WmQ&s=10",beIN Movies 2 Action
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs_ZHsk_OZ245ziBJXRl6TPqAU2h0oYJwaAPOtWP1TdQ&s=10",beIN Movies 1 Premiere
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq3dxU3aVmlofjJz54-0rblTqgWOEag3yzlF7RZrqupA&s=10",beIN Series 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqQZbWsMdPW4UZd7uWgF3p-HGGMC5sEP7WQqesJ_EI3A&s=10",beIN Series 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIzlaqx_EWkBDnnD-n2rbnAPzF7lillmPMOK9JhmS1ww&s=10",Fatafeat
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5k54irbINNuy3ahoh7uAzMlfTmKzhnOexmOvAJ47djg&s=10",MBC+ Power
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6jM4Zm7i-5kHrwwGQ7mvno44CMGhTz_Iyd2qytMIF&s=10",MBC+ Variety,
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSurRR3Q7ByZwH-oRi7-7ylq_YDtsrNteb6rn4gB-Xmbw&s=10",MBC Max,
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-9r6YnRJMqA_8FLlCUhv5XMmbM9dfgWRBEWhoFHmDw&s=10",MBC Drama
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrecywlOIJfdxtJ1gli8eM6iHEiS-MJXsh2EdHdNuf3g&s=10",MBC 4
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_4/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc_action.jpg",MBC action
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc_iraq.jpg",MBC Iraq
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_iraq/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc_drama_plus.jpg",mbc drama plus
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc_persia.jpg",MBC Persia
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_persia/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://i.imgur.com/TTAGFHG.png",MBC Bollywood
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa1DxgPsVNRTEdra6pDxd6F8CxPQUWHQW_qA1JW_PcqQ&s=10",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD",Star Movies Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD",Al Yawm (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
+#EXTINF:-1 tvg-id="Cinema1.ae@SD",Cinema 1 (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 tvg-id="Cinema2.ae@SD",Cinema 2 (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#EXTINF:-1 tvg-id="Fann.ae@SD",Fann (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
+#EXTINF:-1 tvg-id="beINSports.qa@MENA",beIN Sports (720p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports1.qa@MENA",beIN Sports 1 (720p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports2.qa@MENA",beIN Sports 2 (720p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports3.qa@MENA",beIN Sports 3 (720p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports4.qa@MENA",beIN Sports 4 (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports5.qa@MENA",beIN Sports 5 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports6.qa@MENA",beIN Sports 6 (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports7.qa@MENA",beIN Sports 7 (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports8.qa@MENA",beIN Sports 8 (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports9.qa@MENA",beIN Sports 9 (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSports1.qa@France",beIN Sports 1 France (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD",beIN Sports English 1 (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSportsNews.qa@SD",beIN Sports News (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8 
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD",beIN Sports Xtra 1 (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8 
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD",beIN Sports Xtra 2 (1080p) 
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8 
+#EXTINF:-1 tvg-id="AlkassOne.qa@SD",Alkass One (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+#EXTINF:-1 tvg-id="AlkassTwo.qa@SD",Alkass Two (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
+#EXTINF:-1 tvg-id="AlkassThree.qa@SD",Alkass Three (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
+#EXTINF:-1 tvg-id="AlkassFour.qa@SD",Alkass Four (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
+#EXTINF:-1 tvg-id="AlkassFive.qa@SD",Alkass Five (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSix.qa@SD",Alkass Six (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSeven.qa@SD",Alkass Seven (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+#EXTINF:-1 tvg-id="AlkassEight.qa@SD",Alkass Eight (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
+#EXTINF:-1 tvg-id="AlkassNine.qa@SD",Alkass Nine (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+#EXTINF:-1 tvg-id="AlkassTen.qa@SD",Alkass Ten (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSHOOF.qa@SD",Alkass SHOOF (1080p)http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8#EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD",Alkass SHOOF 2 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://aloula.faulio.com/storage/mediagallery/47/4f/small_64167a679b7b2b43aa0e9549a920b50dc01cd531.png" ,السعودية الآن 
 http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/1440390
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6PH6566/thikrayat.jpg" group-title="Uncategorized",SAUDIA THIKRAYAT
@@ -5523,6 +5624,77 @@ http://tv.indigotv.me:80/live.ts?channelId=228&uid=7245&deviceMac=00:1A:79:4A:02
 http://tv.cloudcdn.me/live.ts?channelId=222&uid=7133&deviceMac=00:1A:79:4A:02:91
 #EXTINF:-1 ,Meem Tv
 http://tv.cloudcdn.me/live.ts?channelId=369&uid=7133&deviceMac=00:1A:79:4A:02:91
+#EXTINF:-1 tvg-id="FGNChannel.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fgn_channel.png" group-title="Religious",FGN Channel
+http://103.175.73.12:8080/live/856/856_0.m3u8
+#EXTINF:-1 tvg-id="PeaceTVUrdu.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peace_tv_urdu.png" group-title="Religious",Peace TV Urdu
+https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8
+#EXTINF:-1 tvg-id="ChannelWIN.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_win.png" group-title="Religious",Channel WIN
+https://cdn.pishow.tv/ott/live/229/master.m3u8
+#EXTINF:-1 tvg-id="TehzeebTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tehzeeb_tv.png" group-title="Religious",Tehzeeb TV
+https://cdn.pishow.tv/ott/live/239/master.m3u8
+#EXTINF:-1 tvg-id="iPlusTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/iplus_tv.png" group-title="Religious",iPlus TV
+https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8
+#EXTINF:-1 tvg-id="HadiTV1.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hadi_tv.png" group-title="Religious",Hadi TV 1
+https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8
+#EXTINF:-1 tvg-id="AlMahdiTV.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_mahditv.png" group-title="Religious",Al-Mahdi TV
+https://iptv.almahditv.com/almahditv/playlist.m3u8
+#EXTINF:-1 tvg-id="HadiTVDua.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dua_channel.png" group-title="Religious",Hadi TV Dua
+https://newyork.zeuscdn724.com:443/H9/index.m3u8
+#EXTINF:-1 tvg-id="HyderTV.ca" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hyder_tv.png" group-title="Religious",Hyder TV
+https://cdn.live247stream.com/hyder/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NoorTV.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/noor_tv.png" group-title="Religious",Noor TV UK
+https://sscsott.com/srt/noortvuk/index.m3u8
+#EXTINF:-1 tvg-id="AlAtabaQuran.iq" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/alquran_iraq.png" group-title="Religious",Al-Ataba Al-Alawiya Quran TV
+https://ktvlive.online/stream/hls/ch1.m3u8
+#EXTINF:-1 tvg-id="BahrainQuran.bh" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png" group-title="Religious",Bahrain Quran TV
+https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w1461721754_b978000.m3u8
+#EXTINF:-1 tvg-id="IzzahTV.id@SD" tvg-logo="https://i.imgur.com/my7aqLc.png" group-title="Religious",Izzah TV
+https://streaming.radiosalamjambi.com/izzahtv.m3u8
+#EXTINF:-1 tvg-id="ntv.bd" tvg-logo="https://i.imgur.com/wdfdKvC.png" group-title="Religious",Mahaasin TV
+https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8
+#EXTINF:-1 tvg-id="MakkahTV.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_tv.png" group-title="Religious",Makkah TV
+https://media2.streambrothers.com:1936/8122/8122/chunklist_w1247854077.m3u8
+#EXTINF:-1 tvg-id="QatarQuranTV.qa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/qatar_quran_tv.jpg" group-title="Religious",Qatar Quran TV
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+#EXTINF:-1 tvg-id="SharjahQuranRadio.ae" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_quran_radio.png" group-title="Religious",Sharjah Quran Radio
+http://66.45.232.131:9994/;stream.mp3
+#EXTINF:-1 tvg-id="SMCQuranRadioTV.ae" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran_radiotv_smc.png" group-title="Religious",SMC Quran Radio TV
+https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+#EXTINF:-1 tvg-id="PeaceTVEnglish.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peace_tv_english.png" group-title="Religious",Peace TV English
+https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v4a1/mono.m3u8
+#EXTINF:-1 tvg-id="HudaTV.eg" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/huda_tv.gif" group-title="Religious",Huda TV
+https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+#EXTINF:-1 tvg-id="EmanChannel.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/eman_channel.jpg" group-title="Religious",Eman Channel
+https://cd198.anystream.uk:9092/web/emnhdweb/chunks.m3u8
+#EXTINF:-1 tvg-id="IslamChannel.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/islam_tv.png" group-title="Religious",Islam Channel UK
+https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
+#EXTINF:-1 tvg-id="MuslimNetworkTV.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/muslim_network_tv.jpg" group-title="Religious",Muslim Network TV
+https://afghantv.app/hls2/muslimnetwork/index.m3u8
+#EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ahlulbayt_tv.jpg" group-title="Religious",Ahlulbayt TV
+https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
+#EXTINF:-1 tvg-id="AmozhgaryTV.iq" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/amozhgary_tv.png" group-title="Religious",Amozhgary TV
+https://app-live.org/live/3268334b/index.m3u8
+#EXTINF:-1 tvg-id="EslahTV.af" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/eslah_tv.png" group-title="Religious",Eslah TV
+https://eslahtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="IBNTV.tz" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ibn_tv.png" group-title="Religious",IBN TV
+http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8
+#EXTINF:-1 tvg-id="IBNTVAfrica.tz" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ibn_tv_africa.png" group-title="Religious",IBN TV Africa
+http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8
+#EXTINF:-1 tvg-id="IslamTVUrdu.pk" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg" group-title="Religious",Islam TV
+#EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
+https://ay-obiram.emonsa4.workers.dev/islam-tv.m3u8
+#EXTINF:-1 tvg-id="MercyTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mercy_tv.png" group-title="Religious",Mercy TV
+https://fta.ektv.in/live/637/master.m3u8
+#EXTINF:-1 tvg-id="MMTV.mv" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mmtv.png" group-title="Religious",MMTV Maldives
+https://sendlive.online/hls/mmtv.m3u8
+#EXTINF:-1 tvg-id="SafeerTV.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/safeer_tv.png" group-title="Religious",Safeer TV
+https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="SharjahTV2.ae" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sharjah_tv_2.png" group-title="Religious",Sharjah TV 2
+https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TheIslamicNetwork.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_islamic_network.png" group-title="Religious",The Islamic Network (TIN TV)
+https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
+#EXTINF:-1 tvg-id="VelayatTV.ir" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/velayat_tv.jpg" group-title="Religious",Velayat TV
+https://nl.livekadeh.com/hls2/velayattv.m3u8
 
 #EXTINF:-1 tvg-logo="https://iptv.urfan.web.id/logo/alwafa.png" group-title="RELIGI",Al Wafa Tarim TV
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
@@ -5753,6 +5925,8 @@ https://new.rkdy-playlist.workers.dev/p3/live/4439.m3u8?token=RKDYIPTV&key=rkdyi
 https://new.rkdy-playlist.workers.dev/p3/live/4442.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
 #EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLYdkmKmndjX8M3Iz-spuapBA2aifgu_6cQBSBtNrKvewbr7encDJVMQn3&s=10",BEN 10 ALIEN FORCE HD
 https://new.rkdy-playlist.workers.dev/p3/live/4440.m3u8?token=RKDYIPTV&key=rkdyiptv%7Bwvsbf3iz5dcod6kp%7D
+#EXTINF:-1 tvg-id="POWERRANGERS.intl" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C176-1770662594.png" group-title="Kids",POWER RANGERS
+https://mumbai-edge.smartplaytv.in/powerrangers/index.m3u8
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/4008.jpeg", Looney Tunes
 https://new.rkdy-playlist.workers.dev/p1/live/4008.m3u8?token=RKDYIPTV&key=rkdyiptv{yrsxm5pbamozmqky}
@@ -5827,6 +6001,16 @@ https://new.rkdy-playlist.workers.dev/p1/live/6946.m3u8?token=RKDYIPTV&key=rkdyi
 https://new.rkdy-playlist.workers.dev/p1/live/6947.m3u8?token=RKDYIPTV&key=rkdyiptv{xukae4htz9mzqjwv}
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6937.png",Alfa Music Now
 https://new.rkdy-playlist.workers.dev/p1/live/6937.m3u8?token=RKDYIPTV&key=rkdyiptv{xukae4htz9mzqjwv}
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdYhwzYQXa_Ck5Zuh7xQ1TwLMvU2NVdkdW1_2w4XizbQ&s=10",Jeem TV
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdxAMtJt03IXjWsGwJolWBukk_RhVL-X6t1GOplMB--g&s=10",Baraem
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-n82xFw9iRSmp3GQNtAx--ePxWmTAU2cuPtNqOpzhMg&s=10",Nicktoons Arabia
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7jnyleg-x-iCbzivSh5wn3ajpPGYV_2Jyl3AcytAXA&s=10",Nick Jr. Arabia
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST7NswW7y25mWLUyFxa9klVEa7hrGS53VfLRk_jZR2mA&s=10",MBC 3
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/70360.jpeg",Mr been
 https://new.rkdy-playlist.workers.dev/p1/live/473701.m3u8?token=RKDYIPTV&key=rkdyiptv{thivv6olqj112uhy}
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6893.jpeg",Spongobbo
@@ -6701,6 +6885,346 @@ https://bdix.ottking.top:8082/Discovery-Kids/index.m3u8?token=ottking_247_7
 https://bdix.ottking.top:8082/cartoon_network_sd/index.m3u8?token=ottking_247_7
 #EXTINF:-1,Disny-Channel-Hindi
 https://bdix.ottking.top:8082/Disny-Channel-Hindi/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-id="Mr Bean Animated" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_mr_bean_live_action.png" group-title="Kids",Mr Bean Animated
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="LOSSIMPSONS.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/los_simpson.png" group-title="Kids",Los Simpson
+http://srv3.zcast.com.br/sim6al10/sim6al10/playlist.m3u8
+#EXTINF:-1 tvg-id="PeppaPig.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peppa_pig.png" group-title="Kids",Peppa Pig (Pluto TV)
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d14fb6c84dd37df3b4290c5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c287c49-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=58d418cb-223d-4b93-bc8e-5666e9995949
+#EXTINF:-1 tvg-id="Sonic The Hedgehog" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_the_hedgehog.png" group-title="Kids",Sonic the Hedgehog
+https://dtwdcugadwtnw.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="Smurf TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_smurf_tv.png" group-title="Kids",The Smurfs
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
+#EXTINF:-1 tvg-id="BarbieandFriends" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/barbie_and_friends.jpg" group-title="Kids",Barbie and Friends
+https://d1xqdnwy1bo05f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/barb.m3u8
+#EXTINF:-1 tvg-id="Strawberry Shortcake" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/2_strawberry_shortcake.png" group-title="Kids",Strawberry Shortcake
+https://d10c3fwb9yju0h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5zgefp9c8p0b/master.m3u8
+#EXTINF:-1 tvg-id="BotflixTV.us@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/botflix_tv.webp" group-title="Kids",Botflix TV
+https://hls.botflix.tv/tv/index.m3u8
+#EXTINF:-1 tvg-id="MrBeanLiveAction.uk@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_mr_bean_live_action.png" group-title="Kids",Mr Bean Live Action
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="custom.sonic.bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png" group-title="Kids",Sonic Bangla
+https://iptvcable.netlify.app/Altogether-007/Cartoon/SONIC.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKids.au" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_kids.png" group-title="Kids",Discovery Kids Hindi
+#EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
+https://toffee-obiramtv.emonsa4.workers.dev/discovery-kids.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelHD.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_hd_hindi.png" group-title="Kids",Disney Channel HD Hindi
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
+#EXTINF:-1 tvg-id="DisneyChannel.in@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_hindi.png" group-title="Kids",Disney Channel Hindi
+http://vca.easy747.com:80/live/0578694/1295K6K/117791.ts
+#EXTINF:-1 tvg-id="HiDost.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_hi_dost.png" group-title="Kids",Hi Dost!
+https://cdn.pishow.tv/ott/live/224/master.m3u8
+#EXTINF:-1 tvg-id="HoorayKids.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hooray_kids.png" group-title="Kids",Hooray Kids
+https://d3go3d9yw1x2sb.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-obhh0sw25szth/5cc02970-213a-4eea-af2f-6a0dc11ca3a3/0.m3u8
+#EXTINF:-1 tvg-id="SonyYay.in@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_yay.png" group-title="Kids",Sony Yay
+#EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
+https://toffee-obiramtv.emonsa4.workers.dev/sony-yay.m3u8
+#EXTINF:-1 tvg-id="sonyyay.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/2_the_jungle_book.png" group-title="Kids",The Jungle Book
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" group-title="Kids",Cartoon Network
+#EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
+https://toffee-obiramtv.emonsa4.workers.dev/cartoon-network-hd.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" group-title="Kids",Cartoon Network Asia
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 tvg-id="Boomerang" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/boomerang.png" group-title="Kids",Boomerang
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel.png" group-title="Kids",Disney Channel
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
+#EXTINF:-1 tvg-id="disneychannel.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_east.png" group-title="Kids",Disney Channel East
+http://45.228.234.30:16000/play/a01u/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon.png" group-title="Kids",Nickelodeon
+https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-id="NickJr.us@East" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon.png" group-title="Kids",Nickelodeon Pluto TV
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5ca673e0d0bd6c2689c94ce3livestitch/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel&profilesFromStream=true
+#EXTINF:-1 tvg-id="NickHDPlus.in@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nick_hd_plus.png" group-title="Kids",Nick HD+
+http://maxotts.maxdigitaltv.com/x-media/C186/master.m3u8
+#EXTINF:-1 tvg-id="Nicktoons" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nicktoons.png" group-title="Kids",Nicktoons
+https://tvsen5.aynaott.com/nicktoons/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryFamily" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_family.png" group-title="Kids",Discovery Family
+#EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
+https://ay-obiram.emonsa4.workers.dev/discovery-family.m3u8
+#EXTINF:-1 tvg-id="PBS Kids (Eastern Feed)" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/pbs_kids.png" group-title="Kids",PBS Kids East
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 tvg-id="PBSKidsPacific.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_pbs_kids_pacific.png" group-title="Kids",PBS Kids Pacific
+https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
+#EXTINF:-1 tvg-id="PBSKidsMountain.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_pbs_kids_mountain.png" group-title="Kids",PBS Kids Mountain
+https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
+#EXTINF:-1 tvg-id="PBSKidsAlaska.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_pbs_kids_alaska.png" group-title="Kids",PBS Kids Alaska
+https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
+#EXTINF:-1 tvg-id="PBS Kids (Hawaii Feed)" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/pbs_kids.png" group-title="Kids",PBS Kids Hawaii
+https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+#EXTINF:-1 tvg-id="MeTVToons.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/metv_toons.png" group-title="Kids",MeTV Toons
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 tvg-id="POP" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/2_pop.png" group-title="Kids",POP
+https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="US2900015RO" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/kartoon_channel.png" group-title="Kids",Kartoon Channel!
+https://amg01076-lightningintern-kartoonchannel-samsungnz-t8blu.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="Boomerang" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Kids",Boom
+https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
+#EXTINF:-1 tvg-id="CartoonClassics.usa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_classics.png" group-title="Kids",Cartoon Classics
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" group-title="Kids",Cartoon Network Latin
+http://45.228.234.30:16000/play/a006/index.m3u8
+#EXTINF:-1 tvg-id="Add_CARTOON-TV" tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/cartoon-tv/logo/Cartoon classics-tv-400x200.png" group-title="Kids",CARTOON-TV
+https://streams2.sofast.tv/ptnr-lg/title-CARTOON_TV_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d560fb51-529a-4ccc-94bf-01cfb10a1996/manifest.m3u8?
+#EXTINF:-1 tvg-id="CHCH.Hamilton.ON.ca" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_knowledge_network.png" group-title="Kids",Knowledge Network
+https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index_2.m3u8
+#EXTINF:-1 tvg-id="NickHDPlus.in@SD" tvg-logo="https://x1colegal.com/nickonlinebobesponja.png" group-title="Kids",NickOnline Bob Esponja
+https://x1colegal.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Powerkids Kartoon Channel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/2_powerkids_kartoon_channel.jpg" group-title="Kids",Powerkids Kartoon Channel
+https://cc-j2qrmdlg5y7lg.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j2qrmdlg5y7lg/powerkids.m3u8
+#EXTINF:-1 tvg-id="SuperToons TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_supertoons_tv.jpg" group-title="Kids",SuperToons TV
+https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=GBBD5100001HL
+#EXTINF:-1 tvg-id="All Babies Channel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/all_babies_channel.jpg" group-title="Kids",All Babies Channel
+https://d390zi2w1jc4t4.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="BabySharkTV.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/baby_shark_tv.png" group-title="Kids",Baby Shark TV (Pinkfong)
+https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BabyTime.ru@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/baby_time.png" group-title="Kids",Baby Time
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1 tvg-id="BabyFirst" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/babyfirst.png" group-title="Kids",BabyFirst
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" group-title="Kids",Cartoonito
+http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_junior.png" group-title="Kids",Disney Junior
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+#EXTINF:-1 tvg-id="DuckTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_duck_tv.png" group-title="Kids",ducktv
+https://dash3.antik.sk/live/duck_tv/index.m3u8
+#EXTINF:-1 tvg-id="ducktvPLUS.sk@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ducktv_plus.png" group-title="Kids",ducktv plus
+https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
+#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jimjam.png" group-title="Kids",JimJam
+http://88.212.7.14/live/jim_jam_hun/index.m3u8
+#EXTINF:-1 tvg-id="LooLoo Kids TV (1080p)" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/looloo_kids_tv.png" group-title="Kids",LooLoo Kids TV
+https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
+#EXTINF:-1 tvg-id="Mattel Jr. (720p)" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mattel_jr.png" group-title="Kids",Mattel Jr.
+https://dc6v647pwrp79.cloudfront.net/matjr.m3u8
+#EXTINF:-1 tvg-id="MinimaxCEE.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_minimax.png" group-title="Kids",Minimax
+https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
+#EXTINF:-1 tvg-id="Moonbug" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_moonbug.jpg" group-title="Kids",Moonbug Kids
+https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nick_jr.png" group-title="Kids",Nick Jr.
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-id="NickJr.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_nick_jr_us_pluto_tv.png" group-title="Kids",Nick Jr. (Pluto TV)
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca6748a37b88b269472dad9livestitch/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=978&deviceId=5ca6748a37b88b269472dad9&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&profilesFromStream=true
+#EXTINF:-1 tvg-id="PequesTV.pe@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peques_tv.png" group-title="Kids",Peques TV
+https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8
+#EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/plim_plim.png" group-title="Kids",Plim Plim
+http://200.115.120.1:8000/play/ca091/index.m3u8
+#EXTINF:-1 tvg-id="PolsatJimJam.pl@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/polsat_jimjam.png" group-title="Kids",Polsat JimJam
+http://185.227.34.179:8080/jimjam/index.m3u8
+#EXTINF:-1 tvg-id="QausainTV.ng@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/qausain_tv.png" group-title="Kids",Qausain TV
+https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8
+#EXTINF:-1 tvg-id="SemillitasTV.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/semillitas_tv.png" group-title="Kids",Semillitas TV
+http://168.196.127.137:6001/play/a04y/index.m3u8
+#EXTINF:-1 tvg-id="SuperSimpleSongs.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_super_simple_songs.png" group-title="Kids",Super Simple Songs
+https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Teletubbies.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/teletubbies.png" group-title="Kids",Teletubbies
+https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="TiJi.fr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tiji.png" group-title="Kids",TiJi
+https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TinyPOP.uk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_tiny_pop.png" group-title="Kids",Tiny POP
+https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/480p/index.m3u8
+#EXTINF:-1 tvg-id="Tooku.ru@SDn" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_tooku.png" group-title="Kids",Tooku
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 tvg-id="TGJunior.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_toon_goggles_junior.png" group-title="Kids",Toon Goggles Junior
+https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
+#EXTINF:-1 tvg-id="TraLaLaDSN.ro@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tralala_tv.svg" group-title="Kids",TraLaLa TV
+https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
+#EXTINF:-1 tvg-id="CBeebies.pl@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bbc_cbeebies_poland.png" group-title="Kids",BBC CBeebies (Poland)
+http://92.114.85.87:8017/play/a004/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito_cee.png" group-title="Kids",Cartoonito CEE
+http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.it" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" group-title="Kids",Cartoonito Italy
+https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" group-title="Kids",Cartoonito Latin America
+http://45.228.234.30:16000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKids.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_kids.png" group-title="Kids",Discovery Kids Latin America
+http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJr.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_junior.png" group-title="Kids",Disney Junior Latin America
+http://190.60.32.178:8178/play/a0j0/index.m3u8
+#EXTINF:-1 tvg-id="MinimaxCEE.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/minimax_cee.png" group-title="Kids",Minimax CEE
+http://88.212.15.50/live/test_minimax/playlist.m3u8
+#EXTINF:-1 tvg-id="MojiTV.be" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mojitv_belgium.png" group-title="Kids",MojiTV Belgium
+https://odmedia-mojitv-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MojiTV.nl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mojitv_netherlands.png" group-title="Kids",MojiTV Netherlands
+https://odmedia-mojitv-1-nl.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NickJrCEE.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nick_jr.png" group-title="Kids",Nick Jr. CEE
+http://88.212.15.50/live/test_nick_jr/playlist.m3u8
+#EXTINF:-1 tvg-id="CampSpoopy" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_camp_spoopy.png" group-title="Kids",Camp Spoopy
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
+#EXTINF:-1 tvg-id="DisneyXD.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_xd.png" group-title="Kids",Disney XD
+http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 tvg-id="GulliGirl.ru@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gulli_girl.png" group-title="Kids",Gulli Girl
+https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="US2900013AY" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_hot_wheels_action.jpg" group-title="Kids",Hot Wheels Action
+https://dtz4aepbew7ez.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j02089jh4uhwc/hotwh.m3u8
+#EXTINF:-1 tvg-id="IuniorTV.it@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/iunior_tv.png" group-title="Kids",Iunior TV
+https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
+#EXTINF:-1 tvg-id="KIDSFLIX" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_kids_flix.png" group-title="Kids",Kids Flix
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+#EXTINF:-1 tvg-id="MAN-GA.it@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/man_ga.png" group-title="Kids",MAN-GA
+https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u
+#EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/max_anime.jpg" group-title="Kids",MAX Anime
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:-1 tvg-id="Naruto.de" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/naruto_germany.png" group-title="Kids",Naruto Germany
+https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ninja_kidz.png" group-title="Kids",Ninja Kidz
+https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="RetroBlast.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/retroblast_tv.png" group-title="Kids",RetroBlast TV
+https://retroblast.tv/hls/0/stream.m3u8?cachebust=f224d41f
+#EXTINF:-1 tvg-id="RetroCrush.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/retrocrush.png" group-title="Kids",RetroCrush
+https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RyanandFriends.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_ryan_and_friends.png" group-title="Kids",Ryan and Friends
+https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Super.it@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/super_italy.png" group-title="Kids",Super!
+https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperSix.it@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/supersix_lombardia.png" group-title="Kids",SuperSix Lombardia
+https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
+#EXTINF:-1 tvg-id="TeenNick.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/teennick.png" group-title="Kids",TeenNick
+https://tvsen7.aynaott.com/teennick/index.m3u8
+#EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_lego_channel.svg" group-title="Kids",The LEGO Channel
+https://dh18i7whff86v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pslwq5nud9zg9/index.m3u8
+#EXTINF:-1 tvg-id="toonami.aftermath" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/toonami_aftermath_east.png" group-title="Kids",Toonami Aftermath East
+http://api.toonamiaftermath.com:3000/est/playlist.m3u8
+#EXTINF:-1 tvg-id="toonami.aftermath.west" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/toonami_aftermath_west.svg" group-title="Kids",Toonami Aftermath West
+http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
+#EXTINF:-1 tvg-id="YuGiOh.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/yu_gi_oh.png" group-title="Kids",Yu-Gi-Oh!
+https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
+#EXTINF:-1 tvg-id="30ARidiculousTV.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/30a_ridiculous_tv.jpg" group-title="Kids",30A Ridiculous TV
+https://30a-tv.com/feeds/720p/63.m3u8
+#EXTINF:-1 tvg-id="5-MinuteCrafts" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/5_minute_crafts.png" group-title="Kids",5-Minute Crafts
+https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us@Italy" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/failarmy.png" group-title="Kids",Failarmy
+https://failarmy-international-it.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HAHATV.sk@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/haha_tv.png" group-title="Kids",HAHA TV
+https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_just_for_laughs_gags.png" group-title="Kids",Just For Laughs Gags
+https://distributionsjustepourrire-justforlaughsgags-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MnauTV.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mňau_tv.png" group-title="Kids",Mňau TV
+https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePetCollective.us@India" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_pet_collective.png" group-title="Kids",The Pet Collective
+https://the-pet-collective-international-in.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePetCollective.us@Australia" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_pet_collective_international.png" group-title="Kids",The Pet Collective International
+https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_afarin_tv.png" group-title="Kids",Afarin TV
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="AkiliKids.ke@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/akili_kids.png" group-title="Kids",Akili Kids!
+https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/amou_yazid_tv.png" group-title="Kids",Amou Yazid TV
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="Aqlvoy.uz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/aqlvoy.png" group-title="Kids",Aqlvoy
+https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BeepBeep.intl" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_165_1722074360.png" group-title="Kids",Beep Beep
+https://mumbai-edge.smartplaytv.in/BeepBeep/index.m3u8
+#EXTINF:-1 tvg-id="BoingPlus.it@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Kids",Boing (Spain)
+http://digisat.ddns.net:4022/udp/239.0.5.177:8208
+#EXTINF:-1 tvg-id="CadenaElite.es@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/canal_ipe.png" group-title="Kids",Canal IPe
+http://187.102.210.46/IPE/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" group-title="Kids",Cartoon Network Arabic
+http://149.100.11.252:8000/play/a056/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" group-title="Kids",Cartoon Network CEE
+http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" group-title="Kids",Cartoon Network CEE Ukraine
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" group-title="Kids",Cartoon Network Latin America
+http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
+#EXTINF:-1 tvg-id="CenterTV.gr" tvg-logo="https://i.imgur.com/52JW71Q.png" group-title="Kids",Center TV
+https://eu1.streams.gr:8081/centertv/index.m3u8
+#EXTINF:-1 tvg-id="Clan.es@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/clan_rtve.png" group-title="Kids",Clan (RTVE)
+https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+#EXTINF:-1 tvg-id="Cula4.intl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png" group-title="Kids",Cula4
+http://41.180.140.146:4200/bysid/2106
+#EXTINF:-1 tvg-id="Dios Te Ve Kids" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_dios_te_ve_kids.png" group-title="Kids",Dios Te Ve Kids
+https://s.emisoras.tv:8081/diostevekids/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKids.br" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_kids_brazil.png" group-title="Kids",Discovery Kids Brazil
+http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_disney_channel_latin_america.svg" group-title="Kids",Disney Channel Latin America
+http://15.204.246.24:8080/DisneyHD/index.m3u8
+#EXTINF:-1 tvg-id="DumDum.br@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dumdum.svg" group-title="Kids",DumDum
+http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="EBSKids.kr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ebs_kids.png" group-title="Kids",EBS Kids
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="FunBox.cl@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/funbox.png" group-title="Kids",FunBox
+http://186.148.196.100:8000/play/a00d
+#EXTINF:-1 tvg-id="Gulli.fr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gulli.png" group-title="Kids",Gulli
+http://99.27.51.147:8080/Gulli/index.m3u8
+#EXTINF:-1 tvg-id="HoorayKids.in" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_152_1722073886.png" group-title="Kids",Happy Kids
+https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
+#EXTINF:-1 tvg-id="ImpactoTelevision.pe@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/impacto_televisión.png" group-title="Kids",Impacto Televisión
+https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
+#EXTINF:-1 tvg-id="KiKA.de@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/kika_hd.png" group-title="Kids",KiKA HD
+https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="Kolyokklub.hu@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/kölyökklub.png" group-title="Kids",Kölyökklub
+http://88.212.7.14/live/kolyokklub_atk/index.m3u8
+#EXTINF:-1 tvg-id="MPlus.sa" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="Kids",Maxcine Kids
+https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
+#EXTINF:-1 tvg-id="MBC3USA.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_mbc_3_usa.png" group-title="Kids",MBC 3 USA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.de" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon.png" group-title="Kids",Nickelodeon (Pluto TV DE)
+https://tvsen7.aynaott.com/nicklodean/index.m3u8?e=1779178088&u=617d0e90-2bc6-4dc5-8897-f5638f8fd01a
+#EXTINF:-1 tvg-id="Nickelodeon.de" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nickelodeon Arabia
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.de" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon_germany.svg" group-title="Kids",Nickelodeon Germany
+http://90.183.52.46:4000/play/a046/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon_latin_america.png" group-title="Kids",Nickelodeon Latin America
+http://181.78.79.131:8000/play/a0qm
+#EXTINF:-1 tvg-id="NicktoonsCEE.hu@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nicktoons.png" group-title="Kids",Nicktoons CEE
+http://88.212.15.50/live/test_nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.cl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ntv_chile.svg" group-title="Kids",NTV Chile
+http://45.171.108.253:8888/TELEANTILLAS/index.m3u8
+#EXTINF:-1 tvg-id="PersianaJunior.fr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_persiana_junior.png" group-title="Kids",Persiana Junior
+https://junhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PLUSPLUS.ua@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/plusplus.png" group-title="Kids",PLUSPLUS
+https://iptv.prosto.tv/ch066/index.m3u8
+#EXTINF:-1 tvg-id="POWERRANGERS.intl" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C176-1770662594.png" group-title="Kids",POWER RANGERS
+https://mumbai-edge.smartplaytv.in/powerrangers/index.m3u8
+#EXTINF:-1 tvg-id="RTLSuper.de@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rtl_super_hd.png" group-title="Kids",RTL Super HD
+https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="Sat7Kids.intl" tvg-logo="https://www.parsatv.com/index_files/channels/sat7kids.png" group-title="Kids",Sat7 Kids
+https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/spacetoon_arabic.png" group-title="Kids",Spacetoon Arabic
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+#EXTINF:-1 tvg-id="Spacetoon" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/spacetoon_arabic.png" group-title="Kids",Spacetoon Turkey
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_167_1722074469.png" group-title="Kids",The LEGO
+https://mumbai-edge.smartplaytv.in/TheLego/index.m3u8
+#EXTINF:-1 tvg-id="ToonGoggles.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_toon_goggles.png" group-title="Kids",Toon Goggles
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=36
+#EXTINF:-1 tvg-id="Tooncast.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tooncast_southamerica.png" group-title="Kids",Tooncast
+http://45.228.234.30:16000/play/a019/index.m3u8
+#EXTINF:-1 tvg-id="TurboTV.sk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/turbo_tv.png" group-title="Kids",Turbo TV
+https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="TV2Kids.hu@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tv2_kids.png" group-title="Kids",TV2 Kids
+http://88.212.7.14/live/tv2_kids/index.m3u8
+#EXTINF:-1 tvg-id="TV2Kids.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png" group-title="Kids",TVOKids
+https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="VisionTV.gt" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/visión_tv.png" group-title="Kids",Visión TV
+https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
+#EXTINF:-1 tvg-id="XtremaCartoons.ar" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/xtrema_cartoons.png" group-title="Kids",Xtrema Cartoons
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 tvg-id="ZarokTV.iq@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zarok_tv.png" group-title="Kids",Zarok TV
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ZarokTVSorani.iq@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zarok_tv_sorani.png" group-title="Kids",Zarok TV Sorani
+https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ZOOMOO" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_zoo_moo.png" group-title="Kids",ZooMoo
+https://zoomoo-samsungau.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 tvg-id="CTDecko.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/čt_d_déčko.png" group-title="Kids",ČT :D (Déčko)
+http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="Vgostyakhuskazki.ru@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/в_гостях_у_сказки_fairy_tales.png" group-title="Kids",В гостях у сказки (Fairy Tales)
+https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Detskiy.ru@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/детский_detskiy.png" group-title="Kids",Детский (Detskiy)
+https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Carousel.ru@Plus4" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/карусель_4_carousel.png" group-title="Kids",Карусель +4 (Carousel)
+http://185.37.150.46/Karusel/index.m3u8
+#EXTINF:-1 tvg-id="PixelTV.ua@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/pixel_tv.png" group-title="Kids",Піксель TV (Pixel TV)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="Ryzhiy.ru@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/рыжий_ryzhiy.png" group-title="Kids",Рыжий (Ryzhiy)
+https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TvoeTV.ru" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tvoe_tv.png" group-title="Kids",Твоё ТВ (Tvoe TV)
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:-1 tvg-id="Cartoon Cartoons" tvg-logo="" group-title="Kids",Cartoon Cartoons
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+
+
 #EXTINF:-1, IN | Cartoon NET WORK HD
 http://filex.me:8080/live/03098001921RDB/03098001921RDB/5.m3u8
 #EXTINF:-1, MOTU-PATLU 24/7
@@ -11645,6 +12169,8 @@ https://live-stream.utkalbongo.com/utkalbongo/stream3/hls/sarabanglalive.m3u8
 https://live-stream.utkalbongo.com/utkalbongo/stream8/hls/junglemahallive.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzlclr06Z_NfW3uHmItYF1vRx8TdZNqTzxDVtQ1Sh7CQ&s",Ub Enter10 HD
 https://live-stream.utkalbongo.com/utkalbongo/stream21/hls/ubdemo.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.ggpht.com/F7LwJDXwvSw57w5BtY2AwX8Q3Jk0wFVEclJuYRkIh8fBYiRdKClLf6vnPO2waRt0ctK4mtm_1g=s88-c-k-c0x00ffffff-no-rj",Mahisagni Tv
+https://live-stream.utkalbongo.com/utkalbongo/stream22/hls/mahisagnitvlive.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4CPftxjUuXPYrI9DIV3V8Hq4DmXhYL0UnAg&s",RB BANGLA
 https://live-stream.utkalbongo.com/utkalbongo/stream6/hls/rbbanglalivestream.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://i.postimg.cc/jqBZ8pmh/IMG-20250412-WA0011-Prabir-Paria.jpg",SNB Cinema
@@ -14732,193 +15258,7 @@ http://opplex.to:8080/mohsiniptv/03217772270/381386
 #EXTINF:-1 tvg-id="" tvg-name="AR: BeIN Baraem" tvg-logo="http://109.238.11.8:25461/logo/tv/bb/Bein_Bareem.png" group-title="BEIN ENTERTAINMENT",AR: BeIN Baraem
 http://opplex.ch:8080/Adnan8439/Adnan0000/381389
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/cartoonnetwork/images/7/72/CN_Logo_%28HD%29.png/revision/latest?cb=20111006055719" group-title="INDIAN ▎KIDS", CARTOON NETWORK HD+
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137786
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIzp0DJEzIgMof2Xui9k-eyIM8GE2eaLP1fj6bGHljqKsjixIRmH7dI_Gf&s=10" group-title="INDIAN ▎KIDS", SONY YAY
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137787
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/b/b9/Hungama_TV_logo.png/revision/latest/thumbnail/width/360/height/360?cb=20210625205608" group-title="INDIAN ▎KIDS", HUNGAMA TV
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137788
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Nick.svg/2560px-Nick.svg.png" group-title="INDIAN ▎KIDS", NICK
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137789
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Nick_Jr.logo.png" group-title="INDIAN ▎KIDS", NICK JUNIOR (ENG-HIN)
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137790
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/dreamfiction/images/5/54/2016_Discovery_Kids_logo.svg.png/revision/latest/thumbnail/width/360/height/360?cb=20180819211819" group-title="INDIAN ▎KIDS", DISCOVERY KIDS
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137791
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSr9WuNXpDOFB2X0LQ4XcEeAVlvwbCXX2m_wQNLkwt0naiv70T2gXfiNmL&s=10" group-title="INDIAN ▎KIDS", DISNEY JUNIOR (MULTI)
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137792
-#EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/963/855/png-transparent-disney-channel-the-walt-disney-company-disney-xd-television-channel-others-television-blue-text.png" group-title="INDIAN ▎KIDS", DISNEY CHANNEL HD (MULTI)
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137794
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/2/2b/Nickelodeon_Sonic_logo.png/revision/latest?cb=20231014183709" group-title="INDIAN ▎KIDS", NICK SONIC*
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137795
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/Nick_HD.png" group-title="INDIAN ▎KIDS", NICK HD+ (EN - HIN)
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/137796
-#EXTINF:-1 tvg-logo="https://toplinetaxi.com/wp-content/uploads/2023/08/clock.gif" group-title="INDIAN ▎KIDS", 24/7 DORAEMON CARTOON
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/154546
-#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="INDIAN ▎KIDS", GUBBARE TV
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/220750
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/disneyinternational.png" group-title="INDIAN ▎KIDS", DISNEY INTERNATIONAL HD
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/399613
-#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="INDIAN ▎KIDS", SUPER HUNGAMA
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/820123
-#EXTINF:-1 tvg-logo="https://toplinetaxi.com/wp-content/uploads/2023/08/clock.gif" group-title="INDIAN ▎KIDS", 24/7 PERMAN
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/212430
-#EXTINF:-1 tvg-logo="https://toplinetaxi.com/wp-content/uploads/2023/08/clock.gif" group-title="INDIAN ▎KIDS", 24/7 SHINCHAN
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/220674
-#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="INDIAN ▎ACTIVE", Tata Play Fun Learn Junior
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/731598
-#EXTINF:-1 tvg-logo="https://1.bp.blogspot.com/-RRgeH5srsbE/YGb-rMZUx5I/AAAAAAAAyLE/MHcs6xKXhvQxR9Msk6i5CL1kQhBDJ1hYgCLcBGAsYHQ/s320/manoranjan-grand-logo-.png" group-title="INDIAN ▎MOVIES", MANORANJAN GRAND
-http://live.tivimate.online:8080/omsainet0006/omsainet9090/220633
 
-
-
-#EXTINF:-1 tvg-name="NOOR TV UK" group-title="URDU",NOOR TV UK
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1152.ts
-#EXTINF:-1 tvg-name="Urdu:HADI TV" group-title="URDU",Urdu:HADI TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/697.ts
-#EXTINF:-1 tvg-name="HIDAYAT TV" group-title="URDU",HIDAYAT TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/709.ts
-#EXTINF:-1 tvg-name="AHLEBAIT TV" group-title="URDU",AHLEBAIT TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1024.ts
-#EXTINF:-1 tvg-name="Takbeer TV" group-title="URDU",Takbeer TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/5107.ts
-#EXTINF:-1 tvg-name="HOORA TV HD" group-title="URDU",HOORA TV HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/5591.ts
-#EXTINF:-1 tvg-name="Kids Zone TV" group-title="URDU",Kids Zone TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/5110.ts
-#EXTINF:-1 tvg-name="MINIMAX HD" group-title="URDU",MINIMAX HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/5109.ts
-#EXTINF:-1 tvg-name="PLANET FUN" group-title="URDU",PLANET FUN
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/5356.ts
-#EXTINF:-1 tvg-name="Cartoon network HD" group-title="KIDS",Cartoon network HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/752.ts
-#EXTINF:-1 tvg-name="Cartoon Network US" group-title="KIDS",Cartoon Network US
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1128.ts
-#EXTINF:-1 tvg-name="Cartoon Network india" group-title="KIDS",Cartoon Network india
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/458.ts
-#EXTINF:-1 tvg-name="Sly Cinema Animation FHD" group-title="KIDS",Sly Cinema Animation FHD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/460.ts
-#EXTINF:-1 tvg-name="DISNEY JR HD" group-title="KIDS",DISNEY JR HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/4936.ts
-#EXTINF:-1 tvg-name="NICK PLUTO" group-title="KIDS",NICK PLUTO
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/985.ts
-#EXTINF:-1 tvg-name="NICK JR FHD" group-title="KIDS",NICK JR FHD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/4935.ts
-#EXTINF:-1 tvg-name="Boomerang FHD" group-title="KIDS",Boomerang FHD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1992.ts
-#EXTINF:-1 tvg-name="CBBC FHD" group-title="KIDS",CBBC FHD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1166.ts
-#EXTINF:-1 tvg-name="BBC CBEEBIES" group-title="KIDS",BBC CBEEBIES
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1421.ts
-#EXTINF:-1 tvg-name="CARTOONITO" group-title="KIDS",CARTOONITO
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/754.ts
-#EXTINF:-1 tvg-name="BABY TV" group-title="KIDS",BABY TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/452.ts
-#EXTINF:-1 tvg-name="NICK JR +1" group-title="KIDS",NICK JR +1
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/456.ts
-#EXTINF:-1 tvg-name="CITV UK" group-title="KIDS",CITV UK
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1425.ts
-#EXTINF:-1 tvg-name="Disney XD" group-title="KIDS",Disney XD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/459.ts
-#EXTINF:-1 tvg-name="BBC KIDS HD" group-title="KIDS",BBC KIDS HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/461.ts
-#EXTINF:-1 tvg-name="NICKtoons" group-title="KIDS",NICKtoons
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/462.ts
-#EXTINF:-1 tvg-name="RONGEEN TV" group-title="KIDS",RONGEEN TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/968.ts
-#EXTINF:-1 tvg-name="NICK HINDI" group-title="KIDS",NICK HINDI
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1034.ts
-#EXTINF:-1 tvg-name="CARTOON CLASSIC" group-title="KIDS",CARTOON CLASSIC
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1126.ts
-#EXTINF:-1 tvg-name="Tiny pop" group-title="KIDS",Tiny pop
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/753.ts
-#EXTINF:-1 tvg-name="Disney HD" group-title="KIDS",Disney HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1127.ts
-#EXTINF:-1 tvg-name="KIDDO TV" group-title="KIDS",KIDDO TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/464.ts
-#EXTINF:-1 tvg-name="IE: RTE Junior" group-title="KIDS",IE: RTE Junior
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/5016.ts
-#EXTINF:-1 tvg-name="IN: NICK HD+" group-title="KIDS",IN: NICK HD+
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1272.ts
-#EXTINF:-1 tvg-name="Nickelodeon India" group-title="KIDS",Nickelodeon India
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2333.ts
-#EXTINF:-1 tvg-name="VOW KID" group-title="KIDS",VOW KID
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1999.ts
-#EXTINF:-1 tvg-name="Sony Yay" group-title="KIDS",Sony Yay
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1640.ts
-#EXTINF:-1 tvg-name="Discovery kids" group-title="KIDS",Discovery kids
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1279.ts
-#EXTINF:-1 tvg-name="NICK JR india" group-title="KIDS",NICK JR india
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/457.ts
-#EXTINF:-1 tvg-name="POGO" group-title="KIDS",POGO
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/453.ts
-#EXTINF:-1 tvg-name="SONIC IN" group-title="KIDS",SONIC IN
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/5288.ts
-#EXTINF:-1 tvg-name="KIDS MOVIES- NEW RELEASES" group-title="VIEWER CHANNELS",KIDS MOVIES- NEW RELEASES
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/3023.ts
-#EXTINF:-1 tvg-name="SPACETOON ARABIC" group-title="ARABIC",SPACETOON ARABIC
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/1134.ts
-#EXTINF:-1 tvg-name="MBC 3 HD" group-title="ARABIC",MBC 3 HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/956.ts
-#EXTINF:-1 tvg-name="Majd Kids TV HD" group-title="ARABIC",Majd Kids TV HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/5187.ts
-#EXTINF:-1 tvg-name="DE Nickelodeon" group-title="GERMAN",DE Nickelodeon
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2714.ts
-#EXTINF:-1 tvg-name="DE NICK" group-title="GERMAN",DE NICK
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2708.ts
-#EXTINF:-1 tvg-name="DE BABY TV" group-title="GERMAN",DE BABY TV
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2712.ts
-#EXTINF:-1 tvg-name="DE KIKA HD" group-title="GERMAN",DE KIKA HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2713.ts
-#EXTINF:-1 tvg-name="DE Disney Channel" group-title="GERMAN",DE Disney Channel
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2710.ts
-#EXTINF:-1 tvg-name="DE NICKTOONS" group-title="GERMAN",DE NICKTOONS
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2711.ts
-#EXTINF:-1 tvg-name="DE NICK JR HD" group-title="GERMAN",DE NICK JR HD
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2709.ts
-#EXTINF:-1 tvg-name="DE Cartoon Network" group-title="GERMAN",DE Cartoon Network
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/2707.ts
-#EXTINF:-1 tvg-name="SUPER RTL" group-title="GERMAN",SUPER RTL
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/6225.ts
-#EXTINF:-1 tvg-name="Toggo Plus" group-title="GERMAN",Toggo Plus
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/6234.ts
-#EXTINF:-1 tvg-name="RiC" group-title="GERMAN",RiC
-http://main.epgmaker.com/live/y49sz6KMQs/6115263489/6197.ts
-
-
-#EXTINF:-1 group-title="KIDS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtDovzBn80q0LPKyV_vo9ISpHa5uNBDBmzA&s",Nick Bangla 
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/1440977.ts
-#EXTINF:-1 group-title="KIDS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuIXeIQ1ugUHUP5go2QadOSpWJqr4lkvLPTg&s",Rongeen Tv 
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/1441004..ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/sonyyay.png",Sony Yay
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/97825.ts
-#EXTINF:-1 group-title="Arab" tvg-logo="https://mediaready.videoready.tv/tatasky-epg/image/fetch/f_auto,fl_lossy,q_auto,h_250,w_250/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-1356-j5tdnwmw-v1/imageContent-1356-j5tdnwmw-m1.png",Disney Channel
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/112872.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRacidgUrSdyYWwcBvzsJlre5vwTH-v7Xrh0Q&usqp=CAU",Disney HD 
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/63578.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/DIHDlogo.png",Disney International HD
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/112879.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/disneyxd.png",Disney Juniear
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/112884.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/cartoonnetworkplus1.png",Cartoon Network plus
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/112881.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/pogokids.png",Pogo
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/112864.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/nick.png",Nick plus
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/63569.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/discoverykids.png",Discovery Kids
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/112942.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSidfKRoe8lmKDytBjyRENz54zcWYyMFNsmQA&s",Hungama Kids
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/1441461.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/disneyxd.png",Disney Juniear
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/1441466.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/nick.png",Nick plus
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/1441464.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-67799-kx7m7rhc-v1/imageContent-67799-kx7m7rhc-m2.png",Manoranjan Grand
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/1441443.ts
-#EXTINF:-1 group-title="Kids" tvg-logo="https://img.logo-cdn.cc/cartoonnetwork.png",Cartoon Network 
-http://line.dream-4k.cc/live/T9PDHQSJ6E/W1KLEGZ9VE/112886.ts
-#EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="Without category", [AR] JEEM KIDS HD
-http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/1051
 #EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="Without category", [AR] BARAEM KIDS HD
 http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/1049
 #EXTINF:-1 tvg-logo="http://127.0.0.1/" group-title="Without category", [AR] ATFAL & MAWAHEB HD
@@ -15717,135 +16057,6 @@ http://tv.cloudcdn.me/live.ts?channelId=432&uid=7133&deviceMac=00:1A:79:4A:02:91
 http://tv.cloudcdn.me/live.ts?channelId=55902&uid=7133&deviceMac=00:1A:79:4A:02:91
 
 
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Baby Looney Tunes (2002)" tvg-logo="https://i.postimg.cc/pV1f8LCr/Proyectox-24-7-Infantil-1.png" group-title="24/7 INFANTIL",24/7 Baby Looney Tunes (2002)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102584
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Ben 10 (e)" tvg-logo="https://i.postimg.cc/jqw14cZg/Proyectox-24-7-series-Animacion2-1.png" group-title="24/7 SERIES ANIMACION",24/7 Ben 10 (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102881
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Ben 10 - Alience Force (e)" tvg-logo="https://i.postimg.cc/VvCHssJQ/Proyectox-24-7-series-Animacion2.png" group-title="24/7 SERIES ANIMACION",24/7 Ben 10 - Alience Force (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102882
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Ben 10 Ultimate Alien (e)" tvg-logo="https://i.postimg.cc/tRKMS6cX/Proyectox-24-7-series-Animacion2-2.png" group-title="24/7 SERIES ANIMACION",24/7 Ben 10 Ultimate Alien (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102883
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Bob Esponja (e)" tvg-logo="https://i.postimg.cc/T3bJTvrw/Proyectox-24-7-Infantil-2.png" group-title="24/7 INFANTIL",24/7 Bob Esponja (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95041
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Bobo y Tonto (e)" tvg-logo="https://i.postimg.cc/9fQ8RYDB/Proyectox-24-7-series-Animacion2-3.png" group-title="24/7 SERIES ANIMACION",24/7 Bobo y Tonto (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102884
-#EXTINF:-1 tvg-id="" tvg-name="24/7 CatDog (e)" tvg-logo="https://i.postimg.cc/QxvcqLbH/Proyectox-24-7-Juveniles1-3.png" group-title="24/7 SERIES JUVENILES",24/7 CatDog (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/94989
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Cinema - Disney Animacion (e)" tvg-logo="https://i.postimg.cc/5ttnccgF/Proyectox-Cinema-24.png" group-title="24/7 CINEMA ",24/7 Cinema - Disney Animacion (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95622
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Cinema - Disney Animacion 3D (e)" tvg-logo="https://i.postimg.cc/0QTfJzsp/Proyectox-Cinema-22.png" group-title="24/7 CINEMA ",24/7 Cinema - Disney Animacion 3D (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95623
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Cinema - Disney Live Action (e)" tvg-logo="https://i.postimg.cc/7hN2YhYP/Proyectox-Cinema.png" group-title="24/7 CINEMA ",24/7 Cinema - Disney Live Action (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95624
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Cinema - Documentales (e)" tvg-logo="https://i.postimg.cc/mr6VBdpp/Proyectox-Cinema-25.png" group-title="24/7 CINEMA ",24/7 Cinema - Documentales (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95625
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Cinema - Dramas (e)" tvg-logo="https://i.postimg.cc/y8jvr6mH/Proyectox-Cinema-26.png" group-title="24/7 CINEMA ",24/7 Cinema - Dramas (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95626
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Cinema - Familiar (e)" tvg-logo="https://i.postimg.cc/jj83Cq2X/Proyectox-Cinemax-1.png" group-title="24/7 CINEMA ",24/7 Cinema - Familiar (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95630
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Cinema - Infantiles (e)" tvg-logo="https://i.postimg.cc/ZnNwfrc7/Proyectox-Cinema-30.png" group-title="24/7 CINEMA ",24/7 Cinema - Infantiles (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95632
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Coraje el Perro Cobarde (e)" tvg-logo="https://i.postimg.cc/T39N343w/Proyectox-24-7-series-Animacion2-4.png" group-title="24/7 SERIES ANIMACION",24/7 Coraje el Perro Cobarde (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102885
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Doraemon (e)" tvg-logo="https://i.postimg.cc/L6QCcBdG/Proyectox-24-7-Anime-3.png" group-title="24/7 ANIME",24/7 Doraemon (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/94893
-#EXTINF:-1 tvg-id="" tvg-name="24/7 El Show de los Looney Tunes (e)" tvg-logo="https://i.postimg.cc/W1dfry0L/Proyectox-24-7-Infantil-3.png" group-title="24/7 INFANTIL",24/7 El Show de los Looney Tunes (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95042
-#EXTINF:-1 tvg-id="" tvg-name="24/7 El show de Scooby-Doo y Scrappy-Doo (e)" tvg-logo="https://i.postimg.cc/Fs7xnLz0/Proyectox-24-7-Infantil-4.png" group-title="24/7 INFANTIL",24/7 El show de Scooby-Doo y Scrappy-Doo (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95040
-#EXTINF:-1 tvg-id="" tvg-name="24/7 El show de Tom y Jerry 1980 (e)(1080)" tvg-logo="https://i.postimg.cc/ZnDx5T79/Proyectox-24-7-Infantil-5.png" group-title="24/7 INFANTIL",24/7 El show de Tom y Jerry 1980 (e)(1080)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/101814
-#EXTINF:-1 tvg-id="Canal.#Vamos.sv" tvg-name="24/7 Infantil - Avatar: La leyenda de Aang (e)" tvg-logo="https://i.postimg.cc/J42p1QvT/Proyectox-24-7-Infantil-6.png" group-title="24/7 INFANTIL",24/7 Infantil - Avatar: La leyenda de Aang (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95009
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Ben 10: Ultimate Alien (e)" tvg-logo="https://i.postimg.cc/s2FKWgV7/Proyectox-24-7-Infantil-7.png" group-title="24/7 INFANTIL",24/7 Infantil - Ben 10: Ultimate Alien (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95648
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - El Chavo Animado (e)" tvg-logo="https://i.postimg.cc/c4HDyz9g/Proyectox-24-7-Infantil-9.png" group-title="24/7 INFANTIL",24/7 Infantil - El Chavo Animado (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95012
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - El Pajaro Loco y sus Amigos (e)" tvg-logo="https://i.postimg.cc/1z6C7NWv/Proyectox-24-7-Infantil-10.png" group-title="24/7 INFANTIL",24/7 Infantil - El Pajaro Loco y sus Amigos (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95013
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - El Show Del Pajaro Loco" tvg-logo="https://i.postimg.cc/J4vQwzHv/Proyectox-24-7-Infantil-11.png" group-title="24/7 INFANTIL",24/7 Infantil - El Show Del Pajaro Loco
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95014
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Gravity Falls (E)" tvg-logo="https://i.postimg.cc/x1Zh4Q91/Proyectox-24-7-Infantil-12.png" group-title="24/7 INFANTIL",24/7 Infantil - Gravity Falls (E)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95015
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Jimmy Neutron (e)" tvg-logo="https://i.postimg.cc/XNgh0dnh/Proyectox-24-7-Infantil-13.png" group-title="24/7 INFANTIL",24/7 Infantil - Jimmy Neutron (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95016
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Kick Buttowski (e)" tvg-logo="https://i.postimg.cc/wTTrxMvB/Proyectox-24-7-Infantil-14.png" group-title="24/7 INFANTIL",24/7 Infantil - Kick Buttowski (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95017
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - KND Los Chicos Del Barrio (e)" tvg-logo="https://i.postimg.cc/sXd83JQF/Proyectox-24-7-Infantil-15.png" group-title="24/7 INFANTIL",24/7 Infantil - KND Los Chicos Del Barrio (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95018
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Las Aventuras de Billy y Mandy (e)" tvg-logo="https://i.postimg.cc/28zsqTHr/Proyectox-24-7-Infantil-18.png" group-title="24/7 INFANTIL",24/7 Infantil - Las Aventuras de Billy y Mandy (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95022
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Looney Tunes Platinium (e)" tvg-logo="https://i.postimg.cc/0NTgbs4B/Proyectox-24-7-Infantil-20.png" group-title="24/7 INFANTIL",24/7 Infantil - Looney Tunes Platinium (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102583
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Los Padrinos Magicos" tvg-logo="https://i.postimg.cc/qMwdQWtN/Proyectox-24-7-Infantil-21.png" group-title="24/7 INFANTIL",24/7 Infantil - Los Padrinos Magicos
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95653
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Los pingüinos de Madagascar" tvg-logo="https://i.postimg.cc/G2Tc5KWZ/Proyectox-24-7-Infantil-22.png" group-title="24/7 INFANTIL",24/7 Infantil - Los pingüinos de Madagascar
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95028
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Los Pitufos (e)" tvg-logo="https://i.postimg.cc/DzHhLsS5/Proyectox-24-7-Infantil-23.png" group-title="24/7 INFANTIL",24/7 Infantil - Los Pitufos (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95029
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Masha y el Oso (e)" tvg-logo="https://i.postimg.cc/LsnRJv8n/Proyectox-24-7-Infantil-24.png" group-title="24/7 INFANTIL",24/7 Infantil - Masha y el Oso (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95030
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Oye Arnold" tvg-logo="https://i.postimg.cc/CLsw-Xz2L/Proyectox-24-7-Infantil-25.png" group-title="24/7 INFANTIL",24/7 Infantil - Oye Arnold
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95031
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Paw Patrol (e)" tvg-logo="https://i.postimg.cc/NjGQcQh8/Proyectox-24-7-Infantil-26.png" group-title="24/7 INFANTIL",24/7 Infantil - Paw Patrol (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95019
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Peppa Pig (e)" tvg-logo="https://i.postimg.cc/SxGj6Z4d/Proyectox-24-7-Infantil-27.png" group-title="24/7 INFANTIL",24/7 Infantil - Peppa Pig (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95032
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Phineas y Ferb (e)" tvg-logo="https://i.postimg.cc/jjFxcmFH/Proyectox-24-7-Infantil-28.png" group-title="24/7 INFANTIL",24/7 Infantil - Phineas y Ferb (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95033
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Rugrats (e)" tvg-logo="https://i.postimg.cc/JzK4DG3d/Proyectox-24-7-Infantil-29.png" group-title="24/7 INFANTIL",24/7 Infantil - Rugrats (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95034
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Rugrats Crecidos (e)" tvg-logo="https://i.postimg.cc/SKsQWkDQ/Proyectox-24-7-Infantil-30.png" group-title="24/7 INFANTIL",24/7 Infantil - Rugrats Crecidos (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95010
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Infantil - Winnie the Pooh (e)" tvg-logo="https://i.postimg.cc/Y0gChR81/Proyectox-24-7-Infantil-31.png" group-title="24/7 INFANTIL",24/7 Infantil - Winnie the Pooh (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95024
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Johnny Bravo (e)" tvg-logo="https://i.postimg.cc/QMCmxNz4/Proyectox-24-7-series-Animacion2-16.png" group-title="24/7 SERIES ANIMACION",24/7 Johnny Bravo (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102894
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Las aventuras de Timon y Pumba (e)" tvg-logo="https://i.postimg.cc/vBCmYk7Y/Proyectox-24-7-Infantiles.png" group-title="24/7 INFANTIL",24/7 Las aventuras de Timon y Pumba (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102588
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Las chicas superpoderosas (e)" tvg-logo="https://i.postimg.cc/yx4yPm8t/Proyectox-24-7-series-Animacion2-23.png" group-title="24/7 SERIES ANIMACION",24/7 Las chicas superpoderosas (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102911
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Las macabras aventuras de Billy y Mandy (e)" tvg-logo="https://i.postimg.cc/MGg767VH/Proyectox-24-7-series-Animacion2-24.png" group-title="24/7 SERIES ANIMACION",24/7 Las macabras aventuras de Billy y Mandy (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102900
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Las Nuevas Aventuras De Los Picapiedras (e)(1080)" tvg-logo="" group-title="24/7 RETRO",24/7 Las Nuevas Aventuras De Los Picapiedras (e)(1080)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/110038
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Las nuevas Aventuras de Scooby-Doo (e)" tvg-logo="https://i.postimg.cc/ZqKnVrKS/Proyectox-24-7-Infantiles-1.png" group-title="24/7 INFANTIL",24/7 Las nuevas Aventuras de Scooby-Doo (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95035
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Lobo Ralph y Perro Sam (e)" tvg-logo="https://i.postimg.cc/DftWnJ5r/Proyectox-24-7-Infantiles-2.png" group-title="24/7 INFANTIL",24/7 Lobo Ralph y Perro Sam (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102586
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Los Simpson - 11al20 (e)" tvg-logo="https://i.postimg.cc/8kwsVwpp/Proyectox-24-7-Comedia-Animada-2.png" group-title="24/7 COMEDIA ANIMADA",24/7 Los Simpson - 11al20 (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/94882
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Los Simpson - 1al10 (e)" tvg-logo="https://i.postimg.cc/nrdLYVRj/Proyectox-24-7-Comedia-Animada-3.png" group-title="24/7 COMEDIA ANIMADA",24/7 Los Simpson - 1al10 (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/94881
-#EXTINF:-1 tvg-id="" tvg-name="24/7 Los Simpson - 21al35 (e)" tvg-logo="https://i.postimg.cc/BvWnCVgg/Proyectox-24-7-Comedia-Animada-4.png" group-title="24/7 COMEDIA ANIMADA",24/7 Los Simpson - 21al35 (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/94883
-#EXTINF:-1,24/7 Los Supersonicos (1962)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/105643
-#EXTINF:-1,24/7 Los Thunderman (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95002
-#EXTINF:-1,24/7 Peliculas Cartoon Network (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102905
-#EXTINF:-1,24/7 Pepe Le Pew (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102585
-#EXTINF:-1,24/7 Scooby-Doo Misterios S. A.
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95039
-#EXTINF:-1,24/7 Scooby-Doo y adivina quién?
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95037
-#EXTINF:-1,24/7 Soy La Comadreja (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102907
-#EXTINF:-1,24/7 Speedy Gonzales (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102587
-#EXTINF:-1,24/7 Tom Y Jerry (e)(1080)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/101184
-#EXTINF:-1,24/7 Un cachorro llamado Scooby Doo (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95036
-#EXTINF:-1,24/7 Un Show mas (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102912
-#EXTINF:-1,24/7 ¡Scooby-Doo, dónde estás!
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/95038
-#EXTINF:-1,24/7 Las aventuras de Timon y Pumba (e)
-http://tv.zapping.life:8080/hernanllerena1/89fVTSCGJS/102588
-
 #EXTINF:-1,AR: Utoon TV HD
 http://258540820214.d4ktv.info/DRFOURK234/j6914uju6w/184144
 
@@ -15864,142 +16075,6 @@ http://87.255.35.150:18811/
 http://87.255.35.150:18212
 #EXTINF:,Sony yay 
 http://87.255.35.150:18285
-
-
-
-#EXTINF:-1,Duacovery kid
-http://vocotv.live:80/yesterday/yesterday/722629
-#EXTINF:-1,24/7 Tom and Jerry Tales
-http://vocotv.live:80/yesterday/yesterday/89176
-#EXTINF:-1,24/7 The Powerpuff Girls
-http://vocotv.live:80/yesterday/yesterday/89179
-#EXTINF:-1,24/7 SpongeBob SquarePants
-http://vocotv.live:80/yesterday/yesterday/89183
-#EXTINF:-1,24/7 CatDog
-http://vocotv.live:80/yesterday/yesterday/89233
-#EXTINF:-1,24/7 Phineas and Ferb
-http://vocotv.live:80/yesterday/yesterday/102392
-#EXTINF:-1,24/7 Chowder
-http://vocotv.live:80/yesterday/yesterday/102443
-#EXTINF:-1,24/7 Johnny Test
-http://vocotv.live:80/yesterday/yesterday/102418
-#EXTINF:-1,24/7 Mickey and the Roadster Racers
-http://vocotv.live:80/yesterday/yesterday/102406
-#EXTINF:-1,24/7 The Smurfs
-http://vocotv.live:80/yesterday/yesterday/102362
-#EXTINF:-1,24/7 The Tom and Jerry Show
-http://vocotv.live:80/yesterday/yesterday/102361
-#EXTINF:-1,24/7 The Looney Tunes Show
-http://vocotv.live:80/yesterday/yesterday/102366
-#EXTINF:-1,24/7 Power Rangers Beast Morphers
-http://vocotv.live:80/yesterday/yesterday/89194
-#EXTINF:-1,24/7 Power Rangers Beast Morphers
-http://vocotv.live:80/yesterday/yesterday/89193
-#EXTINF:-1,24/7 Power Rangers in Space
-http://vocotv.live:80/yesterday/yesterday/89192
-#EXTINF:-1,24/7 Power Rangers Turbo
-http://vocotv.live:80/yesterday/yesterday/89191
-#EXTINF:-1,24/7 Power Rangers Zeo
-http://vocotv.live:80/yesterday/yesterday/89190
-#EXTINF:-1,24/7 Power Rangers Dino Super Charge
-http://vocotv.live:80/yesterday/yesterday/90798
-#EXTINF:-1,24/7 Mighty Morphin Power Rangers
-http://vocotv.live:80/yesterday/yesterday/90879
-#EXTINF:-1,24/7 Ben 10 Alien Force
-http://vocotv.live:80/yesterday/yesterday/91203
-#EXTINF:-1,24/7 Ben 10 Omniverse
-http://vocotv.live:80/yesterday/yesterday/91202
-#EXTINF:-1,24/7 Ben 10 Ultimate Alien
-http://vocotv.live:80/yesterday/yesterday/91201
-#EXTINF:-1,24/7 Ben 10
-http://vocotv.live:80/yesterday/yesterday/102453
-
-
-#EXTINF:-1 tvg-id="1445" tvg-name="RTL Kockica" tvg-logo="https://tvprofil.com/img/kanali-logo/rtl-kockica-logo.png" group-title="Kids" ,RTL Kockica
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1445
-#EXTINF:-1 tvg-id="1444" tvg-name="Nickelodeon" tvg-logo="https://tvprofil.com/img/kanali-logo/nickelodeon-logo.png" group-title="Kids" ,Nickelodeon
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1444
-#EXTINF:-1 tvg-id="1443" tvg-name="Nick Jr Hr" tvg-logo="https://tvprofil.com/img/kanali-logo/nick_jr_logo.png" group-title="Kids" ,Nick Jr Hr
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1443
-#EXTINF:-1 tvg-id="1441" tvg-name="Minimax" tvg-logo="https://tvprofil.com/img/kanali-logo/minimax-logo.png" group-title="Kids" ,Minimax
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1441
-#EXTINF:-1 tvg-id="1442" tvg-name="Mini Tv" tvg-logo="" group-title="Kids" ,Mini Tv
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1442
-#EXTINF:-1 tvg-id="1440" tvg-name="Hayatovci" tvg-logo="https://cdn-0.tvprofil.com/cdn/200x64/4/img/kanali-logo/hayatovci-logo.png" group-title="Kids" ,Hayatovci
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1440
-#EXTINF:-1 tvg-id="1439" tvg-name="Pink Kids" tvg-logo="https://tvprofil.com/img/kanali-logo/pink-kids-logo.png" group-title="Kids" ,Pink Kids
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1439
-#EXTINF:-1 tvg-id="1438" tvg-name="Pink Super Kids" tvg-logo="https://tvprofil.com/img/kanali-logo/PinkSuperKids_logo.png" group-title="Kids" ,Pink Super Kids
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1438
-#EXTINF:-1 tvg-id="5212" tvg-name="Pikaboo Hr" tvg-logo="https://tvprofil.com/img/kanali-logo/pikaboo_logo.png" group-title="Kids" ,Pikaboo Hr
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/5212
-#EXTINF:-1 tvg-id="1436" tvg-name="Disney Channel UK" tvg-logo="https://tvprofil.com/img/kanali-logo/disney_channel_2019.png" group-title="Kids" ,Disney Channel UK
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1436
-#EXTINF:-1 tvg-id="1435" tvg-name="Disney Junior UK" tvg-logo="" group-title="Kids" ,Disney Junior UK
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1435
-#EXTINF:-1 tvg-id="1433" tvg-name="Cartoon Network UK" tvg-logo="https://tvprofil.com/img/kanali-logo/cartoon_network_de.png" group-title="Kids" ,Cartoon Network UK
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1433
-#EXTINF:-1 tvg-id="13839" tvg-name="Boomerang (DE)" tvg-logo="https://tvprofil.com/img/kanali-logo/boomerang_it_logo.png" group-title="Kids" ,Boomerang (DE)
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/13839
-#EXTINF:-1 tvg-id="13840" tvg-name="CARTOON NETWORK DE" tvg-logo="https://tvprofil.com/img/kanali-logo/cartoon_network_de.png" group-title="Kids" ,CARTOON NETWORK DE
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/13840
-#EXTINF:-1 tvg-id="4841" tvg-name="Disney Channel De" tvg-logo="https://tvprofil.com/img/kanali-logo/disney_channel_2019.png" group-title="Kids" ,Disney Channel De
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/4841
-#EXTINF:-1 tvg-id="6925" tvg-name="Disney Cinemagic DE" tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4f62318602691.560c0356efb24.jpg" group-title="Kids" ,Disney Cinemagic DE
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/6925
-#EXTINF:-1 tvg-id="6923" tvg-name="Disney Junior DE" tvg-logo="https://tvprofil.com/img/kanali-logo/disney-junior-logo.png" group-title="Kids" ,Disney Junior DE
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/6923
-#EXTINF:-1 tvg-id="6924" tvg-name="Disney XD DE" tvg-logo="" group-title="Kids" ,Disney XD DE
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/6924
-#EXTINF:-1 tvg-id="1432" tvg-name="Kika DE" tvg-logo="https://tvprofil.com/img/kanali-logo/kika-logo.png" group-title="Kids" ,Kika DE
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1432
-#EXTINF:-1 tvg-id="1430" tvg-name="Nickelodeon DE" tvg-logo="https://tvprofil.com/img/kanali-logo/nickelodeon-logo.png" group-title="Kids" ,Nickelodeon DE
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1430
-#EXTINF:-1 tvg-id="34187" tvg-name="NickToons DE" tvg-logo="" group-title="Kids" ,NickToons DE
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/34187
-#EXTINF:-1 tvg-id="6927" tvg-name="Tnt Kids" tvg-logo="" group-title="Kids" ,Tnt Kids
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/6927
-#EXTINF:-1 tvg-id="1429" tvg-name="Baby TV" tvg-logo="" group-title="Kids" ,Baby TV
-http://103.121.49.231/XX24SuadViberRazmjena50/SPfbtyeepaup/1429
-
-
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/disney.png" group-title="AS | HINDI", HINDI - Disney
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/117791
-#EXTINF:-1 tvg-logo="https://go4.pw/EUROPE/FRANCE/DISNEYJUNIORHD.png" group-title="AS | HINDI", HINDI - DISNEY JUNIOR
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/175130
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIAN/DISNEYINTERNATIONALHD.png" group-title="AS | ENGLISH", ENGLISH - DISNEY INTERNATIONAL HD
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/34706
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIAN/NICKPLUSHD.png" group-title="AS | HINDI", HINDI - NICK PLUS HD
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/72232
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/NICK_JUNIOR.png" group-title="AS | HINDI", HINDI - NICK+ FHD
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/510219
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/NICK_JUNIOR.png" group-title="AS | HINDI", HINDI - NICK+ FHD ENGLISH FHD
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/510262
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/NICK_ JUNIOR.png" group-title="AS | HINDI", HINDI - NICK JUNIOR FHD TELUGU
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/694097
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/NICK_JUNIOR.png" group-title="AS | HINDI", HINDI - NICK JUNIOR FHD
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/510236
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/NICK_JUNIOR.png" group-title="AS | HINDI", HINDI - NICK JUNIOR FHD GUJARATI
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/694110
-#EXTINF:-1 tvg-logo="https://go4.pw/India/SONY_yay.png" group-title="AS | HINDI", HINDI - SONY YAY
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/72153
-#EXTINF:-1 tvg-logo="https://go4.pw/India/DISCOVERY.png" group-title="AS | HINDI", HINDI - DISCOVERY KIDS HD TELUGU 
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/606156
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/pogo.png" group-title="AS | HINDI", HINDI - POGO KIDS
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/117790
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIAN/CARTOONNETWORK.png" group-title="AS | HINDI", HINDI - CARTOON NETWORK
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/175131
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIAN/BABYTVHDi.png" group-title="AS | HINDI", HINDI - BABY TV HDI
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/72172
-#EXTINF:-1 tvg-logo="https://go4.pw/India/SONIC_HD.png" group-title="AS | HINDI", HINDI - SONIC HD
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/510222
-#EXTINF:-1 tvg-logo="https://go4.pw/EUROPE/FRANCE/DISNEYJUNIORHD.png" group-title="AS | HINDI", HINDI - DISNEY INTERNATIONAL HD
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/694181
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/HUNGAMA_KIDS.png" group-title="AS | HINDI", HINDI - HUNGAMA KIDS
-http://agh2019.xyz:80/SOFIANBENAISSA/X7KJL94/510267
-
-
-
 
 #EXTINF:-1 group-title="Kids" tvg-logo="https://mediaready.videoready.tv/tatasky-epg/image/fetch/f_auto,fl_lossy,q_auto,h_250,w_250/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-1356-j5tdnwmw-v1/imageContent-1356-j5tdnwmw-m1.png",Disney Channel
 https://live.dinesh29.com.np/stream/livetv/disneychannel/master.m3u8
