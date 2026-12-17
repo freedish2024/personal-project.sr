@@ -1038,6 +1038,40 @@ https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
 https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
 #EXTINF:-1,Discovery-HD
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+#EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD",Al-Souriya TV (1080p) 
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8 
+#EXTINF:-1 tvg-id="AlalamNewsChannelSyria.sy@SD",Alalam News Channel Syria (1080p) 
+http://live2.alalam.ir/alalam.m3u8 
+#EXTINF:-1 tvg-id="AlikhbariaSyria.sy@SD",Alikhbaria Syria (1080p) 
+http://185.9.2.18/chid_423/index.m3u8 
+#EXTINF:-1 tvg-id="Althania.sy@SD",Althania (1080p) 
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8 
+#EXTINF:-1 tvg-id="Althania.sy@SD",Althania 
+https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8 
+#EXTINF:-1 tvg-id="HalabTodayTV.sy@SD",Halab Today TV (1080p) 
+https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8 
+#EXTINF:-1 tvg-id="HalabTodayTV.sy@SD",Halab Today TV (1080p) 
+https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8 
+#EXTINF:-1 tvg-id="Prime.sy@HD",Prime (1080p) 
+https://cdn.bestream.io/prime/prime.m3u8 
+#EXTINF:-1 tvg-id="RojavaTV.sy@SD",Rojava TV (1080p) 
+https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8 
+#EXTINF:-1 tvg-id="RonahiTV.sy@SD",Ronahi TV (1080p) 
+https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8 
+#EXTINF:-1 tvg-id="SyriaTV.sy@SD",Syria TV (1080p) 
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8 
+#EXTINF:-1 tvg-id="SyriaTV.sy@SD",Syria TV (1080p) 
+https://qmcconnect.qa/api/StreamServices/arabictvsyria1/master.m3u8 
+#EXTINF:-1 tvg-id="SyriaTV.sy@SD",Syria TV (1080p) 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017 
+#EXTINF:-1 tvg-id="SyriaTV.sy@SD",Syria TV (1080p) 
+https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8 
+#EXTINF:-1 tvg-id="WelatTV.sy@HD",Welat TV (1080i) 
+https://stream.badinan.xyz/welat/tv/playlist.m3u8 
+#EXTINF:-1 tvg-id="SyrianNewsChannel.sy@SD",Syrian News Channel (1080p) 
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8 
+#EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD",Al-Souriya TV (1080p) 
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://aloula.faulio.com/storage/mediagallery/47/4f/small_64167a679b7b2b43aa0e9549a920b50dc01cd531.png" ,السعودية الآن 
 http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/1440390
@@ -10100,6 +10134,8 @@ https://iptv.porosh.com.bd/tmp_hls/4a47d2983c8bd392b120b627e0e1cab4/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://porosh.com.bd/upload/tv/tv_1793692485_8098.png",porbo24
 https://iptv.porosh.com.bd/tmp_hls/28f248e9279ac845995c4e9f8af35c2b/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://rsmoviebanglatv.com/rs-movie-hd24-logo.png",RS Movie Bangla 
+https://iptv.porosh.com.bd/tmp_hls/e07413354875be01a996dc560274708e/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://rsmoviebanglatv.com/rs-movie-hd24-logo.png",RS Movie Bangla 
 https://rs.porosh.com.bd/tv.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/QaMxee0mZVJLDWQpLssrTPxED-cMHkhgAU428IvZaHdko0Vx3JLuchIEj8dGsD0iuGFak0h9Kw=s900-c-k-c0x00ffffff-no-rj",RightTV
 https://iptv.porosh.com.bd/tmp_hls/51ef186e18dc00c2d31982567235c559/index.m3u8
@@ -11274,8 +11310,7 @@ http://flussonic.deltainfonet.com/58_MY-TV/tracks-v1a1/mono.m3u8
 http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.lyngsat.com/logo/tv/cc/channel-16-bd.png",Channel 16
-https://aps32.playlist.ttvnw.net/v1/playlist/Cv4GDnqRpqYCS2ln6Qro8y2ABHU5fEPkbrHkFg4tPYoa7v9TCPL5qbZsIz2zQyJUp3PsHMh9dxa5X73kdCi2k5tbJfdQR7nQRIQM-9vRAJZd-AuRuPW1amjW9mNby3gDihy8tb4vKa6p8w9vCUcAGpbdEhvPW6Z75miTzz4m7FspvUQaZ4-_bFoPT_E6DssdSnnR-j5PFgUsfXG4fs-Bgi6I9Fhb2z3fqCZfA4Cuz1--erzUa-Jg1XprHa-beot_IkJzyaMrXYosIAmXbJOOqGCCinEpjxfR6YM1zeuAL7_NGO8a10ULnw6aemOYvrTd5zzN3A_7BoDI-xdKby8NFFei3aao2rCQWhenuNFi2o8hec0oaU1MqUv_wFLJTTcIvTBiQaiT6TXpecNgdRUNzsbBuA3OyVzTVHLaxy-D1IitUnoXmNJ533eWv44KiM2W7itwdJ0atq23UmKYFiGfD9omwK5341Gw_ED9V--6dgRwcUGMx5UCFXKdPk2_X_9jmGDDX2HIk_Q-1p1SXJLUg-YZI3n1EQx7c75P-t8ygsaqLdHczKqzOi4PuqgN1yifd8Bz3EcfJVUoQywpukdqeWUX1A1Xj2-Y1nK3M8g5GlmoAOxFvkRjYPw99siHJPhUb8JpOSr5_uzwb6fpfNUuyXjgoE8O5gn6w_HYUXtyvSTSsribokHMVCnsyBaikFJxxO2Co1fzEdHvZfFir7a_JVfDQ26q6dlE-cubcL83ovbvC3zgNTxtvUwtGzl2Up90dGIo2FAVeac4GvnK2bvyQav9AXWKrfsSvvmC13f7UrNr0yjSQxwjYPDhSk5FcK3NF2haOMm_Nou5_2e9hA3dvGBZCfnVXxcHAMnb5RhypSCpKYxh-DQXl-Kh4ibmYLmCS6rCHjrQ3bizSJmQtYvTj6-fFjl0t5iCVnqPTzK04kbWP4uXZaflD3vl14EhIOFZIyziW_rI7daQHMhj_nPFKGx8Veb7HhW5Pir4Ro1WR8d-I58fMXme4_RdpSUEBlWmaJijUCUDT_m9VpB2f_oX9Q1ilOYnUQWDZwTU4HETpyTo4ZK7UqSwU7w6Pk0cWMJEfFZFEHWQwPAYiodd6fvEpdeT-1U_cUTLeP-KZ2FlBI6uDUd1LKRheMkPLD4-7JW3wp69LYfznzJAUa7JJQdp0RiqMfbdSlXIDlKmcJJAdyHFGgyscklx8yDyPCK7S9cgASoJdXMtd2VzdC0yMKcP.m3u8
-
+https://aps31.playlist.ttvnw.net/v1/playlist/CsUHPWB7Rk3t1dKyzO72OYLh5RoeiE2sW23Rb1o7fl5-NH49dBZSilg3bGw9H6GbIMX6-hvpcIxXFbQ1EKsf_yxxzqvbytiHWeyu1hXdkRfKkWmE8KrfApLy5WjSYABWMsFx7wynpKlWdaPplnOFbCm1PhqmEQU6CHt61JtCer81HzklID36N0U_g98x8I98kZoGC6OBpdH4KkNH_AIN384BOSgwtTZLt59UAOxHhiFK_0wHUcqBlGro-BSeKkMGhcMIg2WPnHRaCQ5UborAE0y1Pwj4J7JOmRako6xVCjJ7U-bE-7EyeJLAtl-wabb0DnfCo7a0tub9jP7WS6uPJKP9wUKI3ol1ZR4NtEJ6efOKtK-pBCeQY2-msw9g_lmAxlb8tjIqIblxz9B62Z98SIB6hQUwNedzLoSpH1U4dyfPgrfRGCbFCA3E39liA_arWYnX0yhzlxD93EfqzG2cqc0zKeFjQKSlIBDnMsAyd6M3K5aqSY5LJp9qHm9Ax2F11DaLPYjAhVVVB8R4WEYoVwDEekONulJoOJcfhmad1-eOSU_yqU0yagXQ7Fy_YdiBxQqtMg9-9mgD3Z5upC8T_MokTbeCbLvj3IkqoFMaejhPC_LDhvcsfYVc1dCio8nYRxh3xXUzs2IuByeRLHIisAfW8r978C0_NXasMkAsZiX5Q1fyj9JY5CUkeaWbfTfKgE3VmbpwPR5wXXALpIo4Lgr52Chdj6xzZq97AEPNwvLPnPvvQRc3s-sAbSxl-JhKQvKSCwkl7cTq2hvRa5GiwgnhnWW5hBNCmhmE3zSzF9LNjzLuuwpqphdKQ9ZOor6QH3hUFtL5pf0zacJW1NaGk3_YAm5X6sTozxvb84k3vQ04wtsi6wQqjTDX_U8Up8066siZ8Nd20bRrzHnQKVULdE5b9QeYUcdZkskgL8vryb4QG8G6-LmHGfn5-15d4lSzj2SqkqdAieo7Q8CsaDV28kiOdoz9D6TMf0CG6ZUp_9lCFZz2xIbol3C0TGQXhMmFm-PGKewQ-oR5y6bRm84vYYgjudP68t5P-PgDe-sZfgr96CII_pe5d4NFVbG3G9eJzQh5BBlyC0SYM3qAOQKdHhSBYlCEWpJ-SNw5ax6hyoUm0f9hWFlyZPigdhYruyVwBJ1mWw-VCxdvsDRJ9SOMy1prkJmnV0LtV5S7avZ_8eH4DUo05oZaQFTuh-A365DbZ0aSkzTdjhrAtDZrwLDQM-ckSV8KshgKQw3ZK2pYoXb4kkjZU1POahv3MGaNlFhT2KpCGw77HIcaDBjccMN_mp93Jo3IvSABKgl1cy13ZXN0LTIw6BA.m3u8
 
 #EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://familytvbd.com/wp-content/uploads/2023/10/Logo.png",Family Tv
 
