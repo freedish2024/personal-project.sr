@@ -988,47 +988,56 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD",TV2 (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
+#EXTINF:-1 tvg-id="TV3.dz@SD",TV3 (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 #EXTINF:-1 tvg-id="ElHayatTV.dz@SD",El Hayat TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
-#EXTINF:-1 tvg-id="AL24News.dz@SD",AL24 News 
-https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8 
-#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD",Amou Yazid TV (576p) 
-http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8 
-#EXTINF:-1 tvg-id="CNA.dz@SD",CNA (360p) [Not 24/7] 
-https://live.creacast.com/cna/stream/playlist.m3u8 
-#EXTINF:-1 tvg-id="CNA.dz@SD",CNA (Chaîne Nord Africaine) (360p) [Not 24/7] 
-https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8 
-#EXTINF:-1 tvg-id="ElHeddafTV.dz@SD",El-Heddaf TV (1080p) 
-https://live.elheddaftv.com:8081/elheddaftv/index.m3u8 
-#EXTINF:-1 tvg-id="ElwataniaTV.dz@SD",Elwatania TV (1080i) 
-https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8 
-#EXTINF:-1 tvg-id="NileDrama.eg@SD",Nile Drama (576p) 
-#EXTVLCOPT:http-referrer=https://entv.dz/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36 
-http://185.9.2.18/chid_352/index.m3u8 
-#EXTINF:-1 tvg-id="TV2.dz@SD",TV2 (1080p) 
-http://185.9.2.18/chid_347/index.m3u8 
-#EXTINF:-1 tvg-id="TV2.dz@SD",TV2 
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8 
-#EXTINF:-1 tvg-id="EchoroukTV.dz@SD",Echorouk TV (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8 
-#EXTINF:-1 tvg-id="EnnaharTV.dz@SD",Ennahar TV (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8 
-#EXTINF:-1 tvg-id="ElBiladTV.dz@SD",El Bilad TV (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8 
-#EXTINF:-1 tvg-id="EchoroukNews.dz@SD",Echorouk News (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8 
-#EXTINF:-1 tvg-id="BahiaTV.dz@SD",Bahia TV (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8 
-#EXTINF:-1 tvg-id="OneTV.dz@SD",One TV (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8 
-#EXTINF:-1 tvg-id="4KidsTV.dz@SD",4Kids TV (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8 
-#EXTINF:-1 tvg-id="TV2.dz@SD",TV2 (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8 
-#EXTINF:-1 tvg-id="ElHayatTV.dz@SD",El Hayat TV (1080p) 
-http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
-
+#EXTINF:-1 tvg-id="AdenTV.ye@SD",Aden TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD",Cartoon Network MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk@MiddleEast",BBC Earth Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk@SD",National Geographic Middle East (540p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk@SD",National Geographic Wild Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk@SD",Travel Channel EMEA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD",Cartoonito MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@SD",Animal Planet Europe (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 tvg-id="DMAX.uk@UK",DMAX (576p)
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@MENA",BabyTV MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+#EXTINF:-1 tvg-id="LuaLuaTV.uk@SD",LuaLua TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
+#EXTINF:-1 tvg-id="TLCArabia.us@SD",TLC Arabia (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us@SD",Food Network EMEA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+#EXTINF:-1 tvg-id="HGTVArabia.us@SD",HGTV Arabia (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD",Animal Planet Latin America HD (1080p)
+http://200.50.155.180:8010/play/animal/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@SD",Cartoonito Latin America (1080p)
+http://200.50.155.180:8010/play/cartoonito/index.m3u8
+#EXTINF:-1 tvg-id="TheFilipinoChannelMiddleEast.us@SD",The Filipino Channel Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD",TCM Middle East (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD",TCM Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Brazil",DreamWorks Channel Latin America Brazil (720p)
+https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Brazil",History 2 Latin America Brazil (720p)
+https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.us@Brazil",Warner Channel Brazil (720p)
+https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
+#EXTINF:-1,Discovery-HD
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://aloula.faulio.com/storage/mediagallery/47/4f/small_64167a679b7b2b43aa0e9549a920b50dc01cd531.png" ,السعودية الآن 
 http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/1440390
@@ -1259,37 +1268,37 @@ https://shd-amg-fast.edgenextcdn.net/tx039/playlist.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx040/playlist.m3u8
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.ggpht.com/ytc/AMLnZu_Gxy8ywjMY6_YPX-1uYtUGA56FOfDoBsH62-ekNA=s900-c-k-c0x00ffffff-no-rj", Al Quran TV
-https://live.kwikmotion.com/ksaquranlive/ksaquran.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/7.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://i.ibb.co/rtkWYHV/20240827-092043.png", Al Sunna TV
-https://live.kwikmotion.com/ksasunnalive/ksasunna.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/6.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://shahid.mbc.net/mediaObject/4fbc1898-90f0-4298-8c2e-681a3e90300d?height=auto&width=288&croppingPoint=&version=1&type=webp", Sbc
-https://live.kwikmotion.com/sbclive/sbc.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/1.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/89/52/fullhd_e07b4198a85a2bc1b3c0733a71f61dd010dec85d.png", Saudi TV
-https://live.kwikmotion.com/ksa1live/ksa1.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/2.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://i.ibb.co/6PH6566/thikrayat.jpg", THIKRAYAT
-https://live.kwikmotion.com/zikrayatlive/zikrayat.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/3.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/47/4f/fullhd_64167a679b7b2b43aa0e9549a920b50dc01cd531.png", Saudia Alaan
-https://live.kwikmotion.com/ksasports4live/ksasports4.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/17.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/11/78/fullhd_3b55efbef523c3a6d6e45d8c5a2d28b86bdf4117.png", Alekhbariya
-https://live.kwikmotion.com/ikhbariyalive/ikhbariya.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/4.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/36/f0/fullhd_7b5a1c62d4c0785dff72d85e41ade22b9478258b.png", Riyadiya 1
-https://live.kwikmotion.com/ksasports1live/ksasports1.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/9.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/57/09/fullhd_470ef56d4e496e82df1d74aca7edeef597b2e541.png", Riyadiya 2
-https://live.kwikmotion.com/ksasports2live/ksasports2.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/10.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/2d/ee/fullhd_f1d461237592b4d46c44a6f300df1d97051f7c55.png", Riyadiya 3
-https://live.kwikmotion.com/ksasports3live/ksasports3.smil/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/16.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/5b/98/fullhd_da335fc25afb1da620b54d6464dcf43738984d0e.png", Saudi Radio
-https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
+https://m3u8-byte.alwaysdata.net/live/11.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png", Riyadh Radio
-https://live.kwikmotion.com/ksariyadhradiolive/ksariyadhradiovision/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/12.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png", Holly Quran Radio
-https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+https://m3u8-byte.alwaysdata.net/live/13.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png", Nida Alislam Radio
-https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
+https://m3u8-byte.alwaysdata.net/live/14.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png", Jedda Radio
-https://live.kwikmotion.com/ksajeddahradiolive/ksajeddahradiovision/playlist_dvr.m3u8
+https://m3u8-byte.alwaysdata.net/live/15.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://aloula.faulio.com/storage/mediagallery/7b/ba/fullhd_e6cc7306ef5148f1d32923048e70a3f827a51e75.png",Khuzamaradio
-https://live.kwikmotion.com/khuzamaradiolive/khuzama_source/playlist.m3u8
+https://m3u8-byte.alwaysdata.net/live/18.m3u8
 
 
 
@@ -5859,6 +5868,8 @@ https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
 https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
 #EXTINF:-1 tvg-id="VelayatTV.ir" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/velayat_tv.jpg" group-title="Religious",Velayat TV
 https://nl.livekadeh.com/hls2/velayattv.m3u8
+#EXTINF:-1 tvg-id="AhlulbaytTV.uk@SD",Ahlulbayt TV (1080p)
+https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://iptv.urfan.web.id/logo/alwafa.png" group-title="RELIGI",Al Wafa Tarim TV
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
@@ -6175,6 +6186,58 @@ http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST7NswW7y25mWLUyFxa9klVEa7hrGS53VfLRk_jZR2mA&s=10",MBC 3
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD",Cartoon Network MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD",Cartoonito MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@MENA",BabyTV MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@SD",Cartoonito Latin America (1080p)
+http://200.50.155.180:8010/play/cartoonito/index.m3u8
+#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Brazil",DreamWorks Channel Latin America Brazil (720p)
+https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil",Cartoon Network Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@Brazil",Cartoonito Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="Tooncast.us@Brazil",Tooncast Brazil (720p)
+https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil",Discovery Kids Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="FXX.us@East",FXX (1080p)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
+#EXTINF:-1 tvg-id="Boomerang.us@SD",Boomerang (720p)
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="BotflixKids.us@HD",Botflix Kids (1080p)
+https://hls.botflix.tv/kids/index.m3u8
+#EXTINF:-1 tvg-id="CBeebiesAsia.uk@Vietnam",CBeebies Asia Vietnam (720p)
+http://antm.dynu.net:14285/rtp/232.84.3.200:11122
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Romania",Cartoonito CEE Romania (576i)
+https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Bulgary",Cartoonito CEE Bulgary
+http://213.91.179.28:8000/play/a0c7
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Czechia",Cartoonito CEE Czechia
+http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Bulgary",Cartoon Network CEE Bulgary
+http://213.91.179.28:8000/play/a08g
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@CzechRepublic",Cartoon Network CEE Czech Republic
+http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine",Cartoon Network CEE Ukraine (576p)
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.uk@SD",Cartoon Network (1080p)
+http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.uk@SD",Nickelodeon (1080p)
+http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.uk@SD",Comedy Central (720p)
+http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
+#EXTINF:-1 tvg-id="SkyKids.uk@SD",Sky Kids (720p)
+http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.uk@SD",Cartoonito (576p)
+http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
+#EXTINF:-1 tvg-id="Boomerang.uk@SD",Boomerang (1080p)
+http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/70360.jpeg",Mr been
 https://new.rkdy-playlist.workers.dev/p1/live/473701.m3u8?token=RKDYIPTV&key=rkdyiptv{thivv6olqj112uhy}
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/6893.jpeg",Spongobbo
@@ -6503,6 +6566,15 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212538/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212533/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAVK_YNlJtPtLVlA1YffCgZeXIX-SB75esUAHGnu9xqA&s=10",BATMAN LA SERIE ANIMADA
 https://183.giatvcdn.com/giatvplayout7/giatv-212528/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",mi padre el rockero
+https://183.giatvcdn.com/giatvplayout7/giatv-213166/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",mi pobre angelito
+https://183.giatvcdn.com/giatvplayout7/giatv-213165/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",MY LITTLE PONY
+https://183.giatvcdn.com/giatvplayout7/giatv-213164/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://cdn.vidiyo.com/branding/ffe249cb-98e0-440c-9a8c-c48c48e4dcfa/logo-1794365991309.png",MI MONSTRUTITO
+https://183.giatvcdn.com/giatvplayout7/giatv-213163/playlist.m3u8
+
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://gia.tv/streams/pptv/211970.jpg?1794927413",pptv
 https://183.giatvcdn.com/giatvplayout7/giatv-211970/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://ssh101.com/img/tvretropalm2020.jpg",TVretropalm2020
