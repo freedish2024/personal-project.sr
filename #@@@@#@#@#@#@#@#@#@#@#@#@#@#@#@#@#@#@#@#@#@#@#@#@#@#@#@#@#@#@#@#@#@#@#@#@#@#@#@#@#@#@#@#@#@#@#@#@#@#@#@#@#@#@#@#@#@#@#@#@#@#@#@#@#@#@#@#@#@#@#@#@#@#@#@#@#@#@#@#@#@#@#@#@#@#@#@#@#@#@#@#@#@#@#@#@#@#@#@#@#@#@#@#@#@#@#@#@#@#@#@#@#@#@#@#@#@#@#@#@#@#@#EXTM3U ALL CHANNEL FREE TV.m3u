@@ -849,6 +849,44 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 tvg-id="Fann.ae@SD",Fann (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD",OSN Showcase Classics (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_376/index.m3u8
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD",Al Safwa (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD",OSN Showcase Classics (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_371/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_372/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_373/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_374/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_375/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_376/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_377/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_378/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_379/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_367/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_382/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_387/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_391/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD",MBC 3 (1080p)
+http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD",Al Safwa (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 #EXTINF:-1 tvg-id="beINSports.qa@MENA",beIN Sports (720p) 
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8 
 #EXTINF:-1 tvg-id="beINSports1.qa@MENA",beIN Sports 1 (720p) 
@@ -899,8 +937,32 @@ http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
 #EXTINF:-1 tvg-id="AlkassTen.qa@SD",Alkass Ten (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
-#EXTINF:-1 tvg-id="AlkassSHOOF.qa@SD",Alkass SHOOF (1080p)http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8#EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD",Alkass SHOOF 2 (720p)
+#EXTINF:-1 tvg-id="AlkassSHOOF.qa@SD",Alkass SHOOF (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD",Alkass SHOOF 2 (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1 tvg-id="CartoonClassics.ru@SD",Cartoon Classics
+http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:-1 tvg-id="beINSports1Turk.tr@SD",beIN Sports 1 Turk (1080p)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2Turk.tr@SD",beIN Sports 2 Turk (1080p)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3Turk.tr@SD",beIN Sports 3 Turk (1080p)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-id="IRIB1.ir@SD",IRIB 1 (576p)
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8
+#EXTINF:-1 tvg-id="IRIB2.ir@SD",IRIB 2 (1082p)
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8
+#EXTINF:-1 tvg-id="IRIB3.ir@SD",IRIB 3 (1082p)
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
+#EXTINF:-1 tvg-id="IRIB4.ir@SD",IRIB 4 (576p)
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
+#EXTINF:-1 tvg-id="Nasim.ir@SD",Nasim (576p)
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8
+#EXTINF:-1 tvg-id="vijuTV1000action.ru@HD",viju TV1000 action HD (1080p)
+http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@SD",Russia-1 (1080p)
+http://edge01.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="SudanTV.sd@SD",Sudan TV (576p)
 http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8
 #EXTINF:-1 tvg-id="TaybaTV.sd@SD",Tayba TV (576p)
@@ -6310,6 +6372,23 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist
 rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://worldstvmobile.com/country/SA/RotanaMusic.sa/Rotana_Music",Rotana Music
 https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKids.ru@HD",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-id="2x2.ru@SD",2x2 (576p)
+http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:-1 tvg-id="2x2.ru@SD",2x2 (576p)
+http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
+#EXTINF:-1 tvg-id="2x2.ru@SD",2x2 (576i)
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
+#EXTINF:-1 tvg-id="BabyTime.ru@SD",Baby Time (576p)
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1 tvg-id="BabyTime.ru@SD",Baby Time (576p)
+https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Carousel.ru@Plus4",Carousel (720p)
+http://185.37.150.46/Karusel/index.m3u8
+#EXTINF:-1 tvg-id="CartoonClassics.ru@SD",Cartoon Classics
+http://88.218.242.237:8001/Cartoon_Classics
+
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH22Fhpwg4ewA-li9quJUcbqQ-4OZ975wqNM7dnH6Tkg&s=10",Bas baro henry
 https://183.giatvcdn.com/giatvplayout7/giatv-212238/playlist.m3u8
