@@ -13043,18 +13043,33 @@ https://playontv.online/khabarbangla/index.m3u8
 https://playontv.online/dristitv/index.m3u8?token=BTVSecure2026Test
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://scontent.fjsr8-1.fna.fbcdn.net/v/t39.30808-1/903735621_1689297315914539_2474056808663329322_n.avif?stp=dst-webp_q70_s200x200&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c16e78&_nc_ohc=p9NnR-NnWPkQ7kNvwF7aAJw&_nc_oc=Adr-XSc9qoxGXrqavMtnc_qRskCXKLqyi-5K1LO72Kf8UVy5P383NiIT3IFj5sC2K6s&_nc_zt=24&_nc_ht=scontent.fjsr8-1.fna&_nc_gid=Vuot7YpHXAl3d1dnhBXyOw&_nc_ss=7b389&oh=00_AQWvZUfxIgHTpUSMZS3G21NM6pVMhXcOJ2EZSKlTxXSzYQ&oe=6B13F432",Sonar Bongo
 http://playontv.online/sonarbongonewss/tracks-v1a1/mono.m3u8?token=BTVSecure2026Test
-#EXTINF:-1 group-title="Bangladesh" https://yt3.googleusercontent.com/3X0ku8bBUq552eTUiemH8FQj8dhTYg2yF_z6tEbS2LVyHxuwGrEUL-BGg8QM5KUVjI_eNTxqdw=s160-c-k-c0x00ffffff-no-rj",Ze Tripura http://playontv.online/ZeTripuraliVe/tracks-v1a1/mono.m3u8?token=BTVSecure2026Test
-#EXTINF:-1 group-title="Bangladesh" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy_IMlPv_SFSN-w_Pwg4AIGjKZRTLHKtVtcKtuOILJkA&s=10",Jm24 NEwss http://playontv.online/Jm24NEwss/tracks-v1a1/mono.m3u8?token=BTVSecure2026Test
+#EXTINF:-1 group-title="Bangladesh" https://yt3.googleusercontent.com/3X0ku8bBUq552eTUiemH8FQj8dhTYg2yF_z6tEbS2LVyHxuwGrEUL-BGg8QM5KUVjI_eNTxqdw=s160-c-k-c0x00ffffff-no-rj",Ze Tripura 
+http://playontv.online/ZeTripuraliVe/tracks-v1a1/mono.m3u8?token=BTVSecure2026Test
+#EXTINF:-1 group-title="Bangladesh" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy_IMlPv_SFSN-w_Pwg4AIGjKZRTLHKtVtcKtuOILJkA&s=10",Jm24 NEwss 
+http://playontv.online/Jm24NEwss/tracks-v1a1/mono.m3u8?token=BTVSecure2026Test
 #EXTINF:-1 group-title="Bangladesh" https://scontent.fzyl7-1.fna.fbcdn.net/v/t39.30808-1/519427392_122271117230067836_7801301506263280516_n.jpg?stp=c0.5000x0.5000f_dst-webp_e15_p192x192_q70_tt1_u&efg=eyJ1cmxnZW4iOiJ1cmxnZW5fZnJvbV91cmwifQ&_nc_cid=0&_nc_ad=z-m&_nc_rml=0&_nc_ht=scontent.fzyl7-1.fna&_nc_cat=104&_nc_ohc=WfaQXNI5CboQ7kNvwGUYGFg&_nc_gid=7HmS883Zsgk6Nlw9ptDmZQ&ccb=1-7&_nc_map=urlgen_bucketless&_nc_sid=f907e8&oh=00_AQXSqbi7KGzyahJGxQwx0GQTi7te8lzBn6huoTO9I5R5Ew&oe=6B2D5CD9",News Now 
 http://playontv.online/Newxnewss/tracks-v1a1/mono.m3u8?token=BTVSecure2026Test
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/fkbr5YfbVwEI4x3Oq3U9w2xbOahbkMJMpfhwx0TPfEqQtRwsq005IhJ5d3-EaX9JQ6Q-9suu=s900-c-k-c0x00ffffff-no-rj",Tara News
 http://15.235.186.109/hls/taratv.m3u8
-
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLT7UxJc5_ljWWF_dWi0wzrZRWo4iFFFSfmA&s",DRISHTI
+https://playontv.online/dristitv/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://scontent.fjsr8-1.fna.fbcdn.net/v/t39.30808-1/903735621_1689297315914539_2474056808663329322_n.avif?stp=dst-webp_q70_s200x200&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c16e78&_nc_ohc=p9NnR-NnWPkQ7kNvwF7aAJw&_nc_oc=Adr-XSc9qoxGXrqavMtnc_qRskCXKLqyi-5K1LO72Kf8UVy5P383NiIT3IFj5sC2K6s&_nc_zt=24&_nc_ht=scontent.fjsr8-1.fna&_nc_gid=Vuot7YpHXAl3d1dnhBXyOw&_nc_ss=7b389&oh=00_AQWvZUfxIgHTpUSMZS3G21NM6pVMhXcOJ2EZSKlTxXSzYQ&oe=6B13F432",Sonar Bongo
+http://playontv.online/sonarbongonewss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Bangladesh" https://yt3.googleusercontent.com/3X0ku8bBUq552eTUiemH8FQj8dhTYg2yF_z6tEbS2LVyHxuwGrEUL-BGg8QM5KUVjI_eNTxqdw=s160-c-k-c0x00ffffff-no-rj",Ze Tripura 
+http://playontv.online/ZeTripuraliVe/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Bangladesh" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy_IMlPv_SFSN-w_Pwg4AIGjKZRTLHKtVtcKtuOILJkA&s=10",Jm24 NEwss 
+http://playontv.online/Jm24NEwss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Bangladesh" https://scontent.fzyl7-1.fna.fbcdn.net/v/t39.30808-1/519427392_122271117230067836_7801301506263280516_n.jpg?stp=c0.5000x0.5000f_dst-webp_e15_p192x192_q70_tt1_u&efg=eyJ1cmxnZW4iOiJ1cmxnZW5fZnJvbV91cmwifQ&_nc_cid=0&_nc_ad=z-m&_nc_rml=0&_nc_ht=scontent.fzyl7-1.fna&_nc_cat=104&_nc_ohc=WfaQXNI5CboQ7kNvwGUYGFg&_nc_gid=7HmS883Zsgk6Nlw9ptDmZQ&ccb=1-7&_nc_map=urlgen_bucketless&_nc_sid=f907e8&oh=00_AQXSqbi7KGzyahJGxQwx0GQTi7te8lzBn6huoTO9I5R5Ew&oe=6B2D5CD9",News Now 
+http://playontv.online/Newxnewss/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://headlines24x7.in/wp-content/uploads/2025/06/cropped-indianrevolution-7.png",Headlines 24x7
 https://streamlive.livebox.co.in/Headlines24x7Newshls/live.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://searchindiatnn.com/wp-content/uploads/2026/03/NEW-LOGO-SEARCH-INDIAN-TNN-3.png",Search India
 https://playontv.online/searchindialive/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/gNqGPxX9O7d0aSJduju3B-1-hG5NZDAi618_OC-qblMCXLqxkv3EMBKL-rvq7VnhPKsYB4JAXw=s900-c-k-c0x00ffffff-no-rj",News8
+https://playontv.online/news8live/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/a/af/BTV_Bhubaneshwari.png/revision/latest/scale-to-width-down/1250?cb=20210918044119",Btv
+https://playontv.online/btvlive/tracks-v1a1/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/gNqGPxX9O7d0aSJduju3B-1-hG5NZDAi618_OC-qblMCXLqxkv3EMBKL-rvq7VnhPKsYB4JAXw=s900-c-k-c0x00ffffff-no-rj",News8
 https://playontv.online/news8live/tracks-v1a1/index.m3u8?token=BTVSecure2026Test
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/a/af/BTV_Bhubaneshwari.png/revision/latest/scale-to-width-down/1250?cb=20210918044119",Btv
