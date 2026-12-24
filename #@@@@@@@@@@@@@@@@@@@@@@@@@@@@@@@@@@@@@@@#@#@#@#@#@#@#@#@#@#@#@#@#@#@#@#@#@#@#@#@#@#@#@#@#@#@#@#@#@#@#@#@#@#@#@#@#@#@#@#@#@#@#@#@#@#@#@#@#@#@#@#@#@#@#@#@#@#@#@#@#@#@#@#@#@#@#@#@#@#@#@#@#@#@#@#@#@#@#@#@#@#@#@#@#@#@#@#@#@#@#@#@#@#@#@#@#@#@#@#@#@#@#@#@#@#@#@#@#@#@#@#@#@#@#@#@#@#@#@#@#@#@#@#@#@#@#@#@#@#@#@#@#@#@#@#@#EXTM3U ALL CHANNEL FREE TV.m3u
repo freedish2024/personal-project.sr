@@ -10639,7 +10639,10 @@ https://jatra.tv/master.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://channelgbangla.com/wp-content/uploads/2026/06/2210d57a-18f6-44ab-8894-fe12eb5abe6b-1.png",G Bangla
 https://cloud2.smartsolbd.com/stream/gbangla/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://deshertvusa.tv/ads/684c151d42fa8.png",Desher Tv Usa
-https://video1.getstreamhosting.com:1936/fvyajvuahe/fvyajvuahe/playlist.m3u8
+https://video1.getstreamhosting.com:1936/server-v58dra/livestream/playlist.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://news.banglaone.tv/storage/logos/r2PeJQRkKVBJNHuA1uABtMFat3ZFlXm4ojTt5SWI.png",Bangla 1
+https://video1.getstreamhosting.com:1936/fbgahehyaj/fbgahehyaj/playlist.m3u8
+
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw6NChwSGYAtxHJMJ_CUndR04Emt1I5DPBn7vUVYrf2zS-a46-hAQt5Dc&s=10", Thikana
 https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDxS4FC8MfvDk5mkGbs-q3FUniCWopwYQKqLvfluJsFA&s=10", Eye Tv
