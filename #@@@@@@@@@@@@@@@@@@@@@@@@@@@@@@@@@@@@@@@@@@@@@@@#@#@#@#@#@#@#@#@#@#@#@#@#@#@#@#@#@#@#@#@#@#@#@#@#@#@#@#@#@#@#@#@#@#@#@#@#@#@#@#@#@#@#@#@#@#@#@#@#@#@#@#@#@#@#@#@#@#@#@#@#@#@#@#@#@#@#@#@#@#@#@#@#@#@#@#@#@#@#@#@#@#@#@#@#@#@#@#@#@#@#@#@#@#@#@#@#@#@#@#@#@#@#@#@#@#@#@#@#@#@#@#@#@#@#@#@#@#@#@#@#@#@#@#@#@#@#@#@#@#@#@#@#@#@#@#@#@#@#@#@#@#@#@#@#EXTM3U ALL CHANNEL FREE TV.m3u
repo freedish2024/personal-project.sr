@@ -10103,9 +10103,9 @@ https://ghudditv.torongoplus.workers.dev/tvapp/Bangla_TV_EU_New/Transcoded/Bangl
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGAnc8Wh4Xk0EsLOlkBJqTnOlAMQjFO4kvNpNoNwX0sq9kUcgML-RiIyNkR4CDc85_mnOp1OT886XdWdhojzRKqQjCDYqo2Iz-aTBhYx25XHVP2CO_6jQuUwNu20iEHDfzhrSoaLCeZpSaZiZd87LQFfqiRZMmX8LI2ZIVfSA15WRpJMnFYes2EvVfdw/s1080/1000046586.png",EP Tv
 https://mtstream.engrmahmudur.com/hls/asian/cdnep/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://bdixbd.net/logos/Star%20Bangla.png?v=1796453448635",Star Bangla
-https://bdixbd.net/play/bedi/webabr.m3u8?device=web-eo6ay1z6&token=w.1798296979.0-T8oEEJIVEqUPFiX9hkmd
+https://bdixbd.net/play/bedi/web.m3u8?device=web-eo6ay1z6&token=w.1798314985.gisnPykFTMqdKzD3L1NMTF
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://bdixbd.net/logos/bangla%20cinema.png?v=1796453448636",Bangla Cinema
-https://bdixbd.net/play/bsc1/web.m3u8?device=web-eo6ay1z6&token=w.1798296979.0-T8oEEJIVEqUPFiX9hkmd
+https://bdixbd.net/play/bsc1/web.m3u8?device=web-eo6ay1z6&token=w.1798313867.0bpVyTF_IjuAAchUrYzMcZ
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.lyngsat.com/logo/tv/mm/movies-24-hd-my.png",Movies 24 Hd
 http://103.168.8.174:9999/stream/channelid/442915548?profile=pass
@@ -10664,6 +10664,8 @@ http://103.102.27.173:84/Bangla-Vision/tracks-v1a1/mono.m3u8
 http://103.102.27.173:84/Ekhon-TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1, SOMOY TV
 http://103.102.27.173:84/SOMOY-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Nagorik_TV
+http://103.102.27.173:84/NAGORIK-TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1, T SPORTS
 http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
 #EXTINF:-1, CHANNEL 16
@@ -10688,36 +10690,36 @@ EXTINF:-1, Colors Bangla
 http://103.102.27.173:84/COLORS-BANGLA-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Sangeet Bangla
 http://103.102.27.173:84/Sangeet-Bangla/tracks-v1a1/mono.m3u8
-#EXTINF:-1, Nagorik_TV
-http://103.102.27.173:84/NAGORIK-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1, TERA-BANGLA
+http://103.102.27.173:84/TERA-BANGLA/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Zee-Bangla-Cinema
 http://103.102.27.173:84/Zee-Bangla-Cinema/tracks-v1a1/mono.m3u8
 #EXTINF:-1, COLORS-BANGLA-CINEMA
 http://103.102.27.173:84/Colors-bangla-cinema/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Star-Bharat
-https://bdix.ottking.top:8082/Star-Bharat/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/Star-Bharat/tracks-v1a1/mono.m3u8
 #EXTINF:-1, SONY-SAB
-https://bdix.ottking.top:8082/SONY-SAB/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/tvfeed1006/tracks-v1a1/mono.m3u8
 #EXTINF:-1, STAR-PLUS-HD
-https://bdix.ottking.top:8082/STAR-PLUS-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/STAR-PLUS-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, COLORS-HD
-https://bdix.ottking.top:8082/COLORS-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/COLORS-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, sonyentertainmnt_hd
-https://bdix.ottking.top:8082/sonyentertainmnt_hd/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/SONY-ENT-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, And-TV-hindi
-https://bdix.ottking.top:8082/And-TV-hindi/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/And-tv-hindi/tracks-v1/mono.m3u8
 #EXTINF:-1, Zee-Anmol
-https://bdix.ottking.top:8082/Zee-Anmol/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/Zee-Anmol/tracks-v1a1/mono.m3u8
 #EXTINF:-1, ZEE-TV-HD
-https://bdix.ottking.top:8082/ZEE-TV-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/ZEE-TV-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, sony max 1
 http://103.102.27.173:84/Sony-Max-1/tracks-v1a1/mono.m3u8
 #EXTINF:-1, sony_max_hd
-https://bdix.ottking.top:8082/sony_max_hd/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/SONY-MAX-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, STAR-GOLD-SELECT-HD
-https://bdix.ottking.top:8082/STAR-GOLD-SELECT-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/STAR-GOLD-select-hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Zee-Action
-https://bdix.ottking.top:8082/Zee-Action/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/Zee-Action/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Goldmines Movies
 http://103.102.27.173:84/Goldmines-Movies/tracks-v1/mono.m3u8
 #EXTINF:-1, Hum Sitarey
@@ -10727,26 +10729,29 @@ http://103.102.27.173:84/HUM-TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Hum Masala
 https://bdix.ottking.top:8082/HUM-TV/video.m3u8?token=ottking_247_7
 #EXTINF:-1, SONY-MAX-2
-https://bdix.ottking.top:8082/SONY-MAX-2/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/Sony-max-2/tracks-v1a1/mono.m3u8
 #EXTINF:-1, STAR-GOLD-2-HD
-https://bdix.ottking.top:8082/STAR-GOLD-2-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/STAR-GOLD-2-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, STAR-GOLD-HD
-https://bdix.ottking.top:8082/STAR-GOLD-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/STAR-GOLD-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, COLORS-CINEPLEX-HD
-https://bdix.ottking.top:8082/COLORS-CINEPLEX-HD/video.m3u8?token=ottking_247_7
-
+http://103.102.27.173:84/COLORS-CINEPLEX-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, ZEE-CINEMA-HD
+http://103.102.27.173:84/ZEE-CINEMA-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, PICTURS-HD
+http://103.102.27.173:84/PICTURS-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, SONY-BBC-EARTH-HD
-https://bdix.ottking.top:8082/SONY-BBC-EARTH-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/SONY-BBC-EARTH-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, TLC
-https://bdix.ottking.top:8082/TLC/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/TLC/tracks-v1a1/mono.m3u8
 #EXTINF:-1, ANIMAL-PLANET-HD
-https://bdix.ottking.top:8082/ANIMAL-PLANET-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/ANIMAL-PLANET-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Discovery-Science
-https://bdix.ottking.top:8082/Discovery-Science/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/Discovery-Science/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Discovery-Turbo
-https://bdix.ottking.top:8082/Discovery-Turbo/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/Discovery-Turbo/tracks-v1a1/mono.m3u8
 #EXTINF:-1, NATGEO-HD
-https://bdix.ottking.top:8082/NATGEO-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/NATGEO-BANGLA/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Investigation Discovery
 http://103.102.27.173:84/Investigation-Discovery/index.m3u8
 #EXTINF:-1, TRAVEL XP BANGLA
@@ -10756,25 +10761,58 @@ http://103.102.27.173:84/Wild-Earth/tracks-v1a1/mono.m3u8
 #EXTINF:-1, discovery-bangla
 http://103.102.27.173:84/DISCOVERY-BANGLA/tracks-v1a1/mono.m3u8
 #EXTINF:-1, LOVE-NATURE
-m
+http://103.102.27.173:84/LOVE-NATURE/tracks-v1a1/mono.m3u8
 #EXTINF:-1, NATGEO WILD HD
 http://103.102.27.173:84/NATGEO-WILD-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, HISTORY TV
-m
+http://103.102.27.173:84/HISTORY-TV-18-HD/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1, Willow-TV
-https://bdix.ottking.top:8082/Willow-TV/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/Willow-TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Ten Sport
 http://103.102.27.173:84/Ten-Sports/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Ten-Cricket
+http://103.102.27.173:84/Ten-Cricket/tracks-v1a1/mono.m3u8
+#EXTINF:-1, STAR-SPORTS-1-HD
+http://103.102.27.173:84/STAR-SPORTS-1-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, STAR-SPORTS-2-HD
-https://bdix.ottking.top:8082/STAR-SPORTS-2-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-SPORTS-SELECT-2-HD
-https://bdix.ottking.top:8082/STAR-SPORTS-SELECT-2-HD/video.m3u8?token=ottking_247_7
+http://103.102.27.173:84/STAR-SPORTS-2-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1, SONY-SPORTS-3
-https://bdix.ottking.top:8082/SONY-SPORTS-3/video.m3u8?token=ottking_247_7
-#EXTINF:-1, sony_sports_1_hd
-https://bdix.ottking.top:8082/sony_sports_1_hd/video.m3u8?token=ottking_247_7
-
+http://103.102.27.173:84/Star-Sports-3/tracks-v1a1/mono.m3u8
+#EXTINF:-1, STAR-SELECT-1-HD
+http://103.102.27.173:84/STAR-SELECT-1-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, STAR-SELECT-2-H
+http://103.102.27.173:84/STAR-SELECT-2-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, SONY-SPORTS-TEN-1HD
+http://103.102.27.173:84/SONY-SPORTS-TEN-1HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, SONY-SPORTS-TEN-2HD
+http://103.102.27.173:84/SONY-SPORTS-TEN-2HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, SONY-SPORTS-TEN-3HD
+http://103.102.27.173:84/SONY-SPORTS-3/tracks-v1a1/mono.m3u8
+#EXTINF:-1, SONY-SPORTS-TEN-4HD
+http://103.102.27.173:84/SONY-SPORTS-TEN-4HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, SONY-SPORTS-TEN-5HD
+http://103.102.27.173:84/SONY-SPORTS-TEN-5HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, A-SPORTS-HD
+http://103.102.27.173:84/A-SPORTS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, PTV-SPORTS-HD
+http://103.102.27.173:84/PTV-SPORTS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Euro-Sports-HD
+http://103.102.27.173:84/Euro-Sports-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Bein-Sports-Xtra
+http://103.102.27.173:84/Bein-Sports-Xtra/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Live Sport
+http://103.102.27.173:84/tvfeed1001/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Bein-Sports 1
+http://103.102.27.173:84/tvfeed1003/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Bein-Sports 2
+http://103.102.27.173:84/tvfeed1004/tracks-v1a1/mono.m3u8
+#EXTINF:-1, FAST-SPORTS-HD
+http://103.102.27.173:84/FAST-SPORTS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Unite8-sports-1
+http://103.102.27.173:84/Unite8-sports-1/tracks-v1a1/mono.m3u8
+#EXTINF:-1, Unite8-sports-2
+http://103.102.27.173:84/Unite8-sports-2/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Lotus
 http://103.102.27.173:84/LOTUS-TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Mnx
@@ -11454,15 +11492,15 @@ https://stream.ottplus.live/live/animal_planet_sd_abr/index.m3u8
 https://stream.ottplus.live/live/animal_planet_hd_abr/index.m3u8
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://kaptv52.com/assets/logo-BKIRTPHs.png",Kap TV 52
-https://aps33.playlist.ttvnw.net/v1/playlist/Cq0HyKpu9LPLYlSoAftvKD0dCkWdtx6TgmbqfyMdHuTgSYzQ6MZS93cXY_4a4Foy_pGZRNoVlw8i8TxJ0XxkSQk2SXh48F6A4FwJ-uQEUawySoxRWY4zG1LwG4O4qdmM4vQgNsu5cKwB00dDfVibK4v4TymaFKX34Qb5Rb5npPvOnkGd-kHVq1wuF_x9343nDAQw4OkU0AP42Y9unOAFPZniKr4Kv8mca6PLP471tXl-LwGsVhcIWLg7NDc9DNO14Pi02F3TKxk8IhaD50vuYGi0dnxljEyB8ENj6arks6mYPz8zNPd2TSMwM4t-HyjLTnDgE3yPozwL0clylcNYcuhRx9R2kEvgYUJSrXUx-hEqOPzmZ91HKhdoDKEJvnLLgEf-r-kWkhXM70tPhOvD0h2IetgQLnGP5eza4MCkqrhmWCAlvabC2jsWybApqH7gO7wMh5Ss5BdJYVcuAekW00yFPLxRe4H-p5EnoEyA4Y7ngElzSJoGSQI7hngFlnW9CzWrcxuFGA1nZc0iVKT3HMp8uyT7RCs50veSYs29MdK9gHOMR_DVm7mzEz47Fj_V4Zy8qgFdvEUT2Ctjl5EDDiQns4y5agPjjJSeGc_svDLg3SU6PXMHgehHy52zwaePKdRJs8CToTFxtglljDrvyZXymFXKFStKjEEAViqgAW_PJKEI1_1W05MAle1-wdj4-wkXCTRz6VuG_I85BmkKr4qawbnHMm0KI10lPEYYo5P_WsEIJVWm5K1cxrWxFCsxEBDF5pPyR8JAFE9_wjr18sDma9j0iufyWuPf0Ce34kDc5lwFV4CTPUM9adrwvrCgE6SbBKNInHrzPfpVD5if5QoBqDVzVz93EuEpJryBdSzFS_iHOC-DzNoEXBXikZlA6s95AKb_leqkz8GzB_kKMmYoly6V6b0m9VSEk5A4sewa_1vZ6uHzC99DCn6IThstdM7rfB3fxpvgGrRbnEkgIrEcjxaC3GIU8UtFW5BC8TAFbd5q6CML8KP-4ynQxhABR4FiFh-yYaOxkoyEe1GwPTwYtZZM8gGPm7Jgwy35o93gkcFSISPYVomsiDPwhRo_kYLHod6gk1MXHWD7fd4L9NDId1oPnVJlTJ3CYN0yp5x8-ylV0Hq-jbzhMb7huLf82renkJJ3q6DKUJMRMxsRm3_DBAtqQLa6AKNXTpn8eILH714cH_-2YsOSu9JEzX5Uwi0i_8hpnnNHjFoSEpsn6zyhU2-Xxg1gPqP3nA6Qf3IaDLweP70mWpVqdztS-SABKgl1cy13ZXN0LTIw8BA.m3u8
+https://aps32.playlist.ttvnw.net/v1/playlist/Cq0HJStjfpfTmR4CesKePyVVTkMnQbysZ3pfWOYMxXQdPQ_7oZJQlbf0mz9esZ-8DEbOHd-fgrMywB_UCDSdo1v2jsPKzr0U5B4rZEk4h43tXJfegzXZYV9zZVBmu8UZYaDZ4NeDCKxJSn3ayB6E_02FQsTbfOTQDJHjRlrWA_X-simf_yutk9lyqaDVgC_LL_FbqFLqUWMes4NzinauC8R0iRqlu4IqaKhza0HAyCnzsmZQJ1Q5OmvwHLcFOmEWLZ2o1RiVgb2RhnQfbHSdvnmO9mTcKY5uqmUZKDs9voFWFnz3pKWykE1-hrhgCwi0i_TApdUN8Y6-zNO4G7AygkqzYKUeV589S6IgwDluPgS2RRkGy4Ud9NzyRTn7kjRiv6uaK_0b3LaSvSfW54NAsAveLw1EfJVmHq9VinzcbwNAyKldYorkHJJfbc55_bkpKtrhKhjj_gNLVcG6PB_UX1Zhvs9-9ND48uY5wM_VqhSsHoxqO_BYjdQH_co0R_UOLR7EI_8Eyc-gnZw1-9XFGErDjPYB4lQ7EFCIslKE_92-6ThDpcxdH7IAbhmsx8iR---psxflOInZb-NXkM4j_gd9HdjuclhS2DvAvIUKt_kalessNx4mnGQ5Vkzqt0QdfxrUPYtvGiuY5roddAdydIs7j_WnXz9hDYCxzstwDDZwMJ5l0SoF5k5YaPAD_zf0MmYlFwDsCskYHJNYd3TQEFgoo0UhP_FwzEd1TFGlDVBfHDLQpw-_APkZ5OqIPDkU-z9JB3sY5lfB0iXzYl1z5AQukzuO1toDOvTFuGKCvrX1kyeWaJ9ckxHTKVdKPU51y21hZt6DSKZMsjl_zP4KEK05drjLzDRQIU0IF1EeE2brDEf6GL9uoiXSVhAd3568VbiQ1Z8M2SPzdRNQX4sFqG3gME-bs0fawtv4lVUMWgXMafFflDMxaRUJ81sT05iOMuyR2_wUA6y-c9UQdyiiyIUNnWlKwjRvRwymvm8MqFApQUhZX6Wlul_Yrd6cTiBd87hgovgWQtI6EGjRg3vHw0i0_3rRHEIfBwwn-vq48RkqvKi-sFBM_zJWwDXPE1-K5IXENZAu2rKGN5yy8deH79m2uGJwFvsbsQh3LY7jVALE9Sf4_C33TchnyIwtPUvNhvvKWPOQvh_kOHhAqOExOdCJ_Js9nDMdqoBoPxcCTZZQlql25tEh1o4OxhM7YBZo4YtFNFPaUfL7tDWwvAK7PvUFhJeijO0WHXlMtSfuQV0aDCrlYcBpUPUXgFX2RSABKgl1cy13ZXN0LTIw8RA.m3u8
 
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.lyngsat.com/logo/tv/cc/channel-16-bd.png",Channel 16
-https://aps32.playlist.ttvnw.net/v1/playlist/CsMH-KT69PX1F7he-1MgAe0xgQo9I3w-MEH1xtN65lHFyn82N5_MRfZah7lYP_owoBS_4aqNYVmPrd3YabJCt_VHGbKBD1XXFRbXrBxKrjB5enOozY3-VLlwJsvK0m8Q_qZDDkR0VxDPncXmp0PJoys-s38F3kkXDEtdTpaAseMZEWG2GHy7pr82D_O1ny9run8g5KA90M8zjLLnhsiwA0YTBt1Ecj0O27GrkkkVYxdPA3gsl3k446LfVH0STik7ld7eiN1-3XnYF35vx9RaRSKxfKIH_Ypnt7F9koWVqr5UYJpVv_sVdHyWpC41vcQ5jEQlfyK8rIH1WUa8KpQdn_GsWJkts6gOaKwXmvQLrKYLXiCcSlQq_rpSIPT7K1xTj-wJgaf6JiE1YPak5cFLuFKcHy7EGkwyJv1E6d9DQ3TioPavuHAfL8u9PylEVdLd5j_6lR08IHdjPsylZe_DOsjCRKDVO_7DXazFmeGtmWOlzXP7kxPGVzoyUkHI2FxT5Ak6aDHe2PuQ2H9tEvh49nW4gfxlKFURw5SrenI7YoWKBn1uNN_xIVjaGEo3KwlsfLUGCUGhLRGt_9-jqHPoB5nqgZ380ZK6YpR__9O_7JFRlFUCFqkMIulT0ASWh3MMXBav-3RW-ydiELxDpojK0S6lDWTSZGUOFeVZbzdLn8os7nRc3lD6xWX-R7yEir96XtdSGLqmhCs0JrvpyUQtc_7VnzEAtUNOizd9ZAIc27hFXYpMxiq7toHlcjI6WthboQBr4tZPfoVJp_m2EkoCTH8N_1LvXTAQyQCDe68MH9UkdChs9GtCa1j3vGw6pF-6BD-pQ0QQKYNGc11w8iLSgv8QdQryFQ3uXDwQ2NsE1gCmDwdNxsNmz3FSbmiGgqSYRNhHoXx8M6kQUP-3bSwCRef5lJk4ty9ho8rdus2UjaRMsmAe-Xu3cIreoZFCfCY4c_ewbLy7_iRRErQ2EpwgqPkBjJV467QrP1j_DIfwT_rqc6ANHFTPVMgvGweIzqEQs19En36Nuims-XeJuUBde_MBXIazucc5wN3IAS65lhGOUoXpUG-cCk7Wl0gLf3LSzwcG3puWKHX5RNv0lcRBF5zWpus9lQedARzc9roC86fTr3JWUhzyuiVYM7Gp09oMtr64gOX_MRoxw5Fb_C8ii64akoOjKiJOulihCLEVSKuJtfqvLFn211pWE8PQQ9WNP6PMG7zX30vDCdKYBUWL6sHCagEiqPhAIVSO1CrIruKXqiZsUKLhw0_BgjqRZTjBgDBE2oUOGgx2IQYubukpTgeA0ecgASoJdXMtd2VzdC0yMPAQ.m3u8
+https://aps31.playlist.ttvnw.net/v1/playlist/CsQHN_6282tY-CF7hpAlApyb5rTRBpONuJkRxZbQRmPUcjI9VIsMlMriPneNtArdH43u0FteeemFIqrx1F4jg0Qby694BIVou7RnaQO1ASNm2_Fd6q-wwwXzZuyIIg_CMYpOAbthAfv_a7L2Ga8uSAbeNRqPCuDMhdwrrNnCjFZvvW5vRqfcPut-YyFb-QGsrg2Vngw3nOajClltjgyOd2ZsyMiZeHFd4zglKbA6h1d7j3FgBUqlwGzYAqVhS9UIXekdI0V1RoUKoKXFCxen3H5V0mALjFnVlvqR1MamrvHpHab-O2-LMWseXIe0ogTnx318T04Sf8LqXONi0bf-kVq-A2orAAch01Nm2DCt3DAAD6QfYNCxwA5uw7zQwmMVMaHhS9x0z4PLUNoH4CmxCAFmnZoHtnCzkcsIbMTrLeBayHrzjkdko8sm-alJHNFQUvPC6DqanvcZZ6x0aZgIAsJq5UVu0WLztdPMmR7yGieVazze0wTXiSDpWrsTSYBKob-HwGFeej_uY0XzNkAzbOZw6F2hrgiTRHh1SskKyZf3FF0AQ32ZhCLlqY8GlAcF0fPvHOWajXje90DGUS3Xoe7J0H52VYy82ihpZoNJ_LmMFbTp1vW-D47OrLsiiVwGEWp_V6RY_gUWP0rQoN9KA-SA0vDo90RkKwte5mOOdVAAzG7VkTUEtK3CMK3DICIU3kHUPW4Fb4-_54Js4rCf8GEfXkqAaUUM6frUTbZ9hCYwraJ_Dyr7OfFpHRxIT8TmsOauERqrrbfAs00l4GjjSg0SqIC5sdenBh1aM4ArOokSHKr-lONHRplmC9ikNhsczfrvlEtP3_ALsZOW99-koEI9CNBQ3EYAb2PPQjQzhWoiI3m3-zxgDTKlyehHjPGnNKJ4o10gFl71ZJXtGiqHl8jZBwvbkMhzzrhdCAo0qsW7WWgP48LMBDbTBf-TRVul4TfOQ7e6S7ufLCnuwvpbOtOVVPApy16DDKvf6M6Cf-XbLt0BFxBeAKAEag0Jou5a1V06gMnGB4U98kTtk-FnOdOJMw8KixKZVEfM7jLaM-2B5zJJClFVMQ5tWuoSytlHmW4O_aNKr2gSO8T8DWUG0VoOAjtMKJkXETXjr1j9GrLBhzLyUIMxbRpEQtkXO5Q-HnL_BDd52hIxhCU-nIqMkYNTMrRvxmuKL4Oj_pWQfSZNmGSkG9eg0iJgoCWhfEWRiL7v8x1SPKrOr57fn14bGpe6TTVhI_9qRvsDCmoQTy4hBp-5dVO0yTJewk3uB_uGEIvx8wapuhoM7hTGdFM-ppMxqaMlIAEqCXVzLXdlc3QtMjDxEA.m3u8
 
 
 #EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://familytvbd.com/wp-content/uploads/2023/10/Logo.png",Family Tv
-https://aps32.playlist.ttvnw.net/v1/playlist/CrgHFp6IQ9W9zL-FqpsuAyC9n5XlpJqpPs1nbIxFsE3yOkmZHqjRL4ofSblunwLMypljyHUaFRu1C5RcYfxesdD7vFgmSk4g43jlsnCgDnuUyYMMlP-5e0wldlPoak9Kz06D4gI9lQkyQ1DvpuLyOYnFH26dGGSyEIb2VPZFkBgNpUTtV-LraWRv9--NBFG8GrGbW0xk28lZdyfDl8dGF4iRa3_Ihh39OfLt8SIsGn-Dpcqu-qUsjaDG0mAlaFAIrYpX7BVdRytpeyp4S7RQYJyJPK6DyfxqP6RkfWsp9sL-CS3VPoKxHoaYPP6P2WHMSWwilFJBZG0_WtQyE2FebK2d1x2VqoWBZD0oNbegx5uCfBVtzn-sX4cfvlkOOBPYM_gXWNdwdqcJEBMYtt-JWMyiz10_0SJYn3Q-PL2NjZBGwXC1dJr1U0r5wmQ6CnF_i3mg9yUPQIjpc6fQecAi40OxjQOxvXW3Wq3GtUVFyCJBfGXjZekNpYEgk2wzX0SS03rEn4i_LDmJvvGCMG6HUwjfI9AvY3xooIwLKKrVlzEvZloWcV5FZF9OlOnORfBSlbUjMQUWtRW-e8dL6yhTo5eoQPXNRtzEvlYnXV9ruOBMEzWLVm_vCvVo1EQvV8ycIaM_nQfXo6OFReDR9ikwlfL5bWPr-sBrL_splAzYSCRBYNQFjChjmfIHOyHtycTHOn0ZFZuRkxu87gsLvo7NjLCpGHNCFuO3Z3YRxtzErDUvftEuY0yZkINy2nPIGmwEQda7taloXmuLG3C0_BE_eLafS3-wG7opQwiOaLF7-FKK6YJCmdzenZU3cRCi4ZJKxczhwq0e4l7v6G8R8Ueax9u3gDmtsgu8Ygz1K_IotJf3iY3nCjiHZOMoTAdlWUO0AsRpbnyNNMt5Ruc4Blnw0919kEkVyLcI-zeFgVXFxpvBcprkt1v5LVJDUgMqHvm8Gy_mRv7kfIMei1FLw9IQUN5rmOqoyB2y9FIOU8VjrIwSs3akhgS-VeVF0nW95FWrLvLAZHGjVenwlrj_txmtp31knVaUIJmBKiLxvnA6N8vUbNGkczFntdXaJWPaqdLDWwvcWz-mwpRF5QJjAf0Dyry7CabF4Wzk9E23LF-BDMEct1uInUta_eT616pjTU0o1nLu-9vvdlasII1iXigfs-04qIqMw_3o-eAhGxMHi0ctISm8COkBvF6ZCrVY2sR8HlQZaZWC-2VF69oyWsn8PvfGboweQHWaMh0fIVDeRDmGz1W_l45RiPm5sBoMgFGp2ggn03tpKffiIAEqCXVzLXdlc3QtMjDvEA.m3u8
+https://aps31.playlist.ttvnw.net/v1/playlist/CrgH40xds85B-haITpAuTKZPA_pj1ue5Bg4IW7qmKA_E3-zzVdJP_05Jh4-Sn9M19vYzaWQ3q_OMPU--cet3ZBVsHU91PnCLDb14aPbkCzTksNhqb1Z7R-bsYCGGI2cuAmhkm8m2h679dHEgoWAeVkOrIUYoJM6jdjhvbJjdzUojtQ3FBQbt7W9A2HPk3BmA2nRJXPckrXQdvwsSqzVWNmO0QJuipHMCtdLY_ij60dHjW9hjUaBSI6M6_Hdp4UEpDEyq-gawdP4Mn1xkzFJ-z0TimsF_kL6-JDIEFpAQCwDseQZrn2C782W0ieROCFHfqhPH4YForEDTd-Ch1AGGkkl6MOPIi5JGo4k64sg4vDtfzTqQoowipg3FLq-8a8uGbNqUDm2IPTjRMPeZEeiDaam2dF3HMPEwTlGrzcxTtz7h29cNBolyXUABCIJBRKTGIf4U9hWAy61gPmi4AclsZhBpVOSdaV80JY4FRty5tHEBeqPV0k7MO-pPnNsUAKh1oD4pBmsMdMiYkxq9Td--meKhevSmD3fvo5yQ2fy0dGmGNeD1Mh77mJTDMHunTvMPXJY4IP7BQQmWfAFGT8-20iemUE3JDPr6uSkBBpkUNdkjol-Dl1roynctDTntpKrMhZG3RMe1RkItEVEDxgLLn3ZiYU7QsYjYKRScYmQtPDDysc8SqXZIwCnfMDd2CJcoh7bk1gVs0A1umkFfYJj2i21y68aNa7B3L6qR41ElpJJroTwik6QByFY1N2-eUm09JWJzvjMdYBJyJsS1Stb62oF-wVcMtzH3BYysCuak35If4WdUd0wFwAEoib_GYXHClIYeHwN-Kk52e36UyTTzKxVh1IyEj13e6JLjygZ7g4JE5oGol--U2D1hzHauOmtH0YW8u7pw4vJ64KsenWACAdUn_ZJ1KddsxPaDY1NDdyAi9LQ4qcQB9ciGJz5i-3zzlCJZRiKE6W88I39O2cDmfG1VJZfVUFf7xotGYQqd4GfxkQPRo35hGO6YaRGfbn__SV7XOhKS87hLZl8W-jPUlj66JYyzmsPuEYa-MRZiv_gqW0RFw56VKBLlatTtSw3Dh9AWWsfLhx7aNn8QCYeFk-F37FM-8UVlwjzoMnCUxjQ4BO28fdY1uucE4UzbVzMjjfG2AJ97NYghyMc6R_T3H-xvEANsYxlWoUy2-RLPzxrwnSQ865rKPQL9-1ZhE3Fkad6HrH5JWyvo0pV-EKn_qSfsl8q_uqs9uslCCWM13-svjLns1mPm_iB-3BoMDhBQxNa6ioUvJAMbIAEqCXVzLXdlc3QtMjDxEA.m3u8
 
 
 #EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://www.shadhinbanglanews.com/uploads/logo/1773072286_456123.jpeg%20copy.jpg",Shadin Bangla
